@@ -50,6 +50,9 @@ theme = "hugo-theme-epignosis"
   tag = "tags"
   category = "category"
 
+[frontmatter]
+  lastmod = ["lastmod"]
+
 [params]
   description = "知识库 — nous (心灵) · physis (自然) · techne (技艺)"
 
@@ -87,6 +90,7 @@ content/
 ---
 title: "Entry Title"
 date: 2026-05-08
+lastmod: 2026-06-01T12:00:00+08:00  # optional: full timestamp, set when revising an entry
 author: "Author Name"            # or authors: ["A", "B"] for multiple
 category: ["techne"]             # physis / techne / nous — single or array
 tags: ["tag1", "tag2"]
@@ -94,7 +98,8 @@ description: "Optional summary shown under the title"
 ---
 ```
 
-- `category` must be one of `physis`, `techne`, `nous` to get its color chip; `date` shows in the entry meta; `author`/`authors` render between the title and meta.
+- `category` must be one of `physis`, `techne`, `nous` to get its color chip; `date` shows beneath the author block; `author`/`authors` render between the title and the date.
+- `lastmod` is optional. Set it to a full ISO 8601 timestamp with timezone, in the same format as `date` (e.g. `2026-06-01T12:00:00+08:00`), when revising an existing entry. The page appends `, updated <YYYY-MM-DD>` directly after the date; if `lastmod` falls on the same day as `date`, that suffix is omitted. Omit it for new entries; `date` keeps the original publication time. With `frontmatter.lastmod = ["lastmod"]` in the site configuration, Hugo does not fall back to `date`, Git, or file modification time.
 
 ### Internal links & backlinks
 

@@ -2,24 +2,24 @@
 <article class="page">
   <header class="page-header">
     <h1>{{ .Title }}</h1>
-    {{ if .Params.authors }}
     <div class="entry-author">
-      {{ range .Params.authors }}
+      {{ with .Params.authors }}
+      {{ range . }}
       <span class="author-name">{{ . }}</span>
       {{ end }}
+      {{ else }}
+      {{ with .Params.author }}
+      <span class="author-name">{{ . }}</span>
+      {{ end }}
+      {{ end }}
+      <time class="entry-date" datetime="{{ .Date.Format "2006-01-02T15:04:05-07:00" }}">{{ .Date.Format "2006-01-02" }}</time>{{ if and (not .Lastmod.IsZero) (ne (.Lastmod.Format "2006-01-02") (.Date.Format "2006-01-02")) }}<span class="entry-updated">, updated <time datetime="{{ .Lastmod.Format "2006-01-02T15:04:05-07:00" }}">{{ .Lastmod.Format "2006-01-02" }}</time></span>{{ end }}
     </div>
-    {{ else if .Params.author }}
-    <div class="entry-author">
-      <span class="author-name">{{ .Params.author }}</span>
-    </div>
-    {{ end }}
     <div class="entry-meta">
       {{ range .Params.category }}
       <a href="{{ "category/" | relURL }}{{ . }}/" class="entry-category cat-{{ . }}">
         {{ . }}
       </a>
       {{ end }}
-      <time class="entry-date" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006-01-02" }}</time>
       {{ with .Params.tags }}
       <span class="entry-tags">
         {{ range . }}
