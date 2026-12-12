@@ -710,7 +710,8 @@ pagefind-modal-trigger::part(button):hover {
   color: #1565c0;
   border-color: #90caf9
 }
-.entry-date {
+.entry-date,
+.entry-updated {
   color: #999
 }
 .entry-tags {
