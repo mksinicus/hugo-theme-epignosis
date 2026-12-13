@@ -13,7 +13,7 @@ export def main [] {
 }
 
 export def build [] {
-  build-css build $SITE_CONFIG
+  build-css build --site-config $SITE_CONFIG
   build-site
   build-search
 }

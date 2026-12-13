@@ -19,7 +19,7 @@ export def build-example [] {
   let config = ([$example_dir 'hugo.toml'] | path join)
   let public_dir = ([$example_dir 'public'] | path join)
   let docs_dir = ([$repo_root 'docs'] | path join)
-  build $config
+  build --site-config $config
   build-site $example_dir $repo_root
   build-search $example_dir $public_dir
   deploy-docs $public_dir $docs_dir

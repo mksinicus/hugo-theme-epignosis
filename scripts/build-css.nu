@@ -18,15 +18,15 @@ const SCSS_DIR = ([$THEME_DIR 'scss'] | path join)
 const CSS_DIR = ([$THEME_DIR 'static' 'css'] | path join)
 const CHROMA_PARTIAL = ([$THEME_DIR 'scss' '_chroma.scss'] | path join)
 
-export def main [site_config: path = '../../hugo.toml'] {
-  build $site_config
+export def main [--site-config: path = '../../hugo.toml'] {
+  build --site-config $site_config
 }
 
-export def build [site_config: path] {
+export def build [--site-config: path] {
   print "🔨 Epignosis CSS..."
   mkdir $CSS_DIR
 
-  let style = (chroma-style $site_config)
+  let style = (chroma-style --site-config $site_config)
   generate-chroma-partial $style
 
   let main_src = ([$SCSS_DIR 'main.scss'] | path join)
@@ -42,7 +42,7 @@ export def build [site_config: path] {
 }
 
 # Colour scheme named by markup.highlight.style in the given site config.
-export def chroma-style [site_config: path] {
+export def chroma-style [--site-config: path] {
   if not ($site_config | path exists) {
     error make {msg: $"site config not found: ($site_config)"}
   }

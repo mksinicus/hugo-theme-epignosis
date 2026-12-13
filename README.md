@@ -175,7 +175,7 @@ nu scripts/build-example.nu  # rebuild exampleSite & publish it into docs/ (GitH
 `build-css.nu` is also a Nushell module: `build.nu` and `build-example.nu` import its `build` command and hand it the site config they build for (`../../hugo.toml` and `exampleSite/hugo.toml`), so the CSS pipeline exists in exactly one place. Run directly, it defaults to `../../hugo.toml`:
 
 ```bash
-nu scripts/build-css.nu path/to/hugo.toml
+nu scripts/build-css.nu --site-config path/to/hugo.toml
 ```
 
 `build.nu` compiles the CSS, runs Hugo against the site **two levels up** (`../..`), then indexes `public/` with Pagefind. If you are developing a site that vendors this theme, run it from the theme folder or replicate the steps (CSS → `hugo` → `pagefind --site public --output-subdir pagefind`).
@@ -214,7 +214,7 @@ hugo-theme-epignosis/
 
 ## Styling & theming
 
-- Single-file compiled CSS: `static/css/main.css`. Edit the SCSS sources under `scss/`, then run `nu scripts/build-css.nu [site config]`. That script also regenerates `scss/_chroma.scss` (Chroma's base colours for unlabelled code blocks, see *Code blocks*) before compiling; the file is gitignored, so never edit it by hand.
+- Single-file compiled CSS: `static/css/main.css`. Edit the SCSS sources under `scss/`, then run `nu scripts/build-css.nu [--site-config <path>]`. That script also regenerates `scss/_chroma.scss` (Chroma's base colours for unlabelled code blocks, see *Code blocks*) before compiling; the file is gitignored, so never edit it by hand.
 - Colors are CSS custom properties in `:root` (`scss/_colors.scss`) — accent, surfaces, callout colors, max widths and the rest are all overridable there.
 - CJK rules live in `scss/_fonts.scss`: font stacks are scoped with `[lang^="zh"]` / `[lang^="ja"]` attribute selectors so they fire for `zh-cn`/`ja-JP` documents without touching code/math fonts; `span.cem` renders the dot-under emphasis mark (print falls back to `text-emphasis`); `del` in Chinese/Japanese text draws a single rule instead of strikethrough.
 
