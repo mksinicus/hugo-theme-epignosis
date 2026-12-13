@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>测试 on Epignosis</title>
+    <link>https://mksinicus.github.io/hugo-theme-epignosis/tags/%E6%B5%8B%E8%AF%95/</link>
+    <description>Recent content in 测试 on Epignosis</description>
+    <generator>Hugo</generator>
+    <language>zh-cn</language>
+    <lastBuildDate>Sun, 13 Dec 2026 20:00:00 +0800</lastBuildDate>
+    <atom:link href="https://mksinicus.github.io/hugo-theme-epignosis/tags/%E6%B5%8B%E8%AF%95/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>代码块工具条测试</title>
+      <link>https://mksinicus.github.io/hugo-theme-epignosis/code-block-test/</link>
+      <pubDate>Sun, 13 Dec 2026 21:40:00 +0800</pubDate>
+      <guid>https://mksinicus.github.io/hugo-theme-epignosis/code-block-test/</guid>
+      <description>&lt;h2 id=&#34;带语言&#34;&gt;带语言&lt;/h2&gt;&#xA;&lt;p&gt;下面的代码块应显示语言名 &lt;code&gt;js&lt;/code&gt;，默认不换行。&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#586e75;background-color:#eee8d5;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-js&#34; data-lang=&#34;js&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#859900&#34;&gt;const&lt;/span&gt; &lt;span style=&#34;color:#268bd2&#34;&gt;message&lt;/span&gt; = &lt;span style=&#34;color:#2aa198&#34;&gt;&amp;#34;This is a deliberately long single line used to check the Toggle Wrap button: aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&amp;#34;&lt;/span&gt;;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#268bd2&#34;&gt;console&lt;/span&gt;.&lt;span style=&#34;color:#268bd2&#34;&gt;log&lt;/span&gt;(&lt;span style=&#34;color:#268bd2&#34;&gt;message&lt;/span&gt;);&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h2 id=&#34;不带语言&#34;&gt;不带语言&lt;/h2&gt;&#xA;&lt;p&gt;这个代码块没有指定语言，左上角应显示 &lt;code&gt;code&lt;/code&gt;。&lt;/p&gt;&#xA;&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;plain text line one&#xA;plain text line two&#xA;&lt;/code&gt;&lt;/pre&gt;&lt;h2 id=&#34;其他语言&#34;&gt;其他语言&lt;/h2&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#586e75;background-color:#eee8d5;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-python&#34; data-lang=&#34;python&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#cb4b16&#34;&gt;print&lt;/span&gt;(&lt;span style=&#34;color:#2aa198&#34;&gt;&amp;#34;hello&amp;#34;&lt;/span&gt;)&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>Lastmod 显示测试</title>
+      <link>https://mksinicus.github.io/hugo-theme-epignosis/lastmod-display-test/</link>
+      <pubDate>Sun, 01 Nov 2026 10:00:00 +0800</pubDate>
+      <guid>https://mksinicus.github.io/hugo-theme-epignosis/lastmod-display-test/</guid>
+      <description>&lt;h2 id=&#34;用途&#34;&gt;用途&lt;/h2&gt;&#xA;&lt;p&gt;这个页面用于检查文章头部的日期显示。&lt;code&gt;date&lt;/code&gt; 与 &lt;code&gt;lastmod&lt;/code&gt; 不在同一天时，日期后面会出现 &lt;code&gt;, updated &amp;lt;日期&amp;gt;&lt;/code&gt;。&lt;/p&gt;&#xA;&lt;h2 id=&#34;当前取值&#34;&gt;当前取值&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;code&gt;date&lt;/code&gt;：2026-11-01&lt;/li&gt;&#xA;&lt;li&gt;&lt;code&gt;lastmod&lt;/code&gt;：2026-12-13&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;预期显示：&lt;code&gt;2026-11-01, updated 2026-12-13&lt;/code&gt;。&lt;/p&gt;&#xA;&lt;h2 id=&#34;同日情况&#34;&gt;同日情况&lt;/h2&gt;&#xA;&lt;p&gt;若 &lt;code&gt;lastmod&lt;/code&gt; 与 &lt;code&gt;date&lt;/code&gt; 是同一天，后缀应当省略，只显示原始日期。这一条用于以后回归检查。&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

@@ -2,59 +2,61 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://mksinicus.github.io/hugo-theme-epignosis/about/</loc>
-    <lastmod>2026-06-12T00:00:00+00:00</lastmod>
+    <loc>https://mksinicus.github.io/hugo-theme-epignosis/category/</loc>
+    <lastmod>2026-12-13T20:00:00+08:00</lastmod>
   </url><url>
     <loc>https://mksinicus.github.io/hugo-theme-epignosis/</loc>
-    <lastmod>2026-06-12T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://mksinicus.github.io/hugo-theme-epignosis/tags/bushiroad/</loc>
-    <lastmod>2026-05-08T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://mksinicus.github.io/hugo-theme-epignosis/category/</loc>
-    <lastmod>2026-05-08T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://mksinicus.github.io/hugo-theme-epignosis/change-npm-global-install-directory/</loc>
-    <lastmod>2026-05-08T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://mksinicus.github.io/hugo-theme-epignosis/tags/node/</loc>
-    <lastmod>2026-05-08T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://mksinicus.github.io/hugo-theme-epignosis/category/nous/</loc>
-    <lastmod>2026-05-08T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://mksinicus.github.io/hugo-theme-epignosis/tags/npm/</loc>
-    <lastmod>2026-05-08T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://mksinicus.github.io/hugo-theme-epignosis/category/physis/</loc>
-    <lastmod>2026-05-08T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-13T20:00:00+08:00</lastmod>
   </url><url>
     <loc>https://mksinicus.github.io/hugo-theme-epignosis/tags/</loc>
-    <lastmod>2026-05-08T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-13T20:00:00+08:00</lastmod>
   </url><url>
     <loc>https://mksinicus.github.io/hugo-theme-epignosis/category/techne/</loc>
-    <lastmod>2026-05-08T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-13T20:00:00+08:00</lastmod>
   </url><url>
-    <loc>https://mksinicus.github.io/hugo-theme-epignosis/tags/%E5%8A%A8%E7%94%BB/</loc>
-    <lastmod>2026-05-08T00:00:00+00:00</lastmod>
+    <loc>https://mksinicus.github.io/hugo-theme-epignosis/tags/%E6%B5%8B%E8%AF%95/</loc>
+    <lastmod>2026-12-13T20:00:00+08:00</lastmod>
   </url><url>
-    <loc>https://mksinicus.github.io/hugo-theme-epignosis/tags/%E8%A7%82%E5%90%8E%E6%84%9F/</loc>
-    <lastmod>2026-05-08T00:00:00+00:00</lastmod>
+    <loc>https://mksinicus.github.io/hugo-theme-epignosis/code-block-test/</loc>
   </url><url>
-    <loc>https://mksinicus.github.io/hugo-theme-epignosis/tags/%E9%85%8D%E7%BD%AE/</loc>
-    <lastmod>2026-05-08T00:00:00+00:00</lastmod>
+    <loc>https://mksinicus.github.io/hugo-theme-epignosis/tags/pagefind/</loc>
   </url><url>
-    <loc>https://mksinicus.github.io/hugo-theme-epignosis/tags/%E6%9D%83%E9%99%90/</loc>
-    <lastmod>2026-05-08T00:00:00+00:00</lastmod>
+    <loc>https://mksinicus.github.io/hugo-theme-epignosis/tags/%E5%89%8D%E7%AB%AF/</loc>
   </url><url>
-    <loc>https://mksinicus.github.io/hugo-theme-epignosis/tags/%E5%B0%91%E5%A5%B3%E6%AD%8C%E5%89%A7/</loc>
-    <lastmod>2026-05-08T00:00:00+00:00</lastmod>
+    <loc>https://mksinicus.github.io/hugo-theme-epignosis/tags/%E6%90%9C%E7%B4%A2/</loc>
   </url><url>
-    <loc>https://mksinicus.github.io/hugo-theme-epignosis/shoujo-kageki-revue-starlight/</loc>
-    <lastmod>2026-05-08T00:00:00+00:00</lastmod>
+    <loc>https://mksinicus.github.io/hugo-theme-epignosis/static-search-with-pagefind/</loc>
   </url><url>
-    <loc>https://mksinicus.github.io/hugo-theme-epignosis/tags/%E9%9F%B3%E4%B9%90%E5%89%A7/</loc>
-    <lastmod>2026-05-08T00:00:00+00:00</lastmod>
+    <loc>https://mksinicus.github.io/hugo-theme-epignosis/tags/git/</loc>
+  </url><url>
+    <loc>https://mksinicus.github.io/hugo-theme-epignosis/tags/hugo/</loc>
+  </url><url>
+    <loc>https://mksinicus.github.io/hugo-theme-epignosis/hugo-theme-development-workflow/</loc>
+  </url><url>
+    <loc>https://mksinicus.github.io/hugo-theme-epignosis/tags/%E4%B8%BB%E9%A2%98%E5%BC%80%E5%8F%91/</loc>
+  </url><url>
+    <loc>https://mksinicus.github.io/hugo-theme-epignosis/category/physis/</loc>
+  </url><url>
+    <loc>https://mksinicus.github.io/hugo-theme-epignosis/tags/%E9%9D%99%E6%80%81%E7%AB%99%E7%82%B9/</loc>
+  </url><url>
+    <loc>https://mksinicus.github.io/hugo-theme-epignosis/static-site-tradeoffs/</loc>
+  </url><url>
+    <loc>https://mksinicus.github.io/hugo-theme-epignosis/tags/%E6%80%A7%E8%83%BD/</loc>
+  </url><url>
+    <loc>https://mksinicus.github.io/hugo-theme-epignosis/category/nous/</loc>
+  </url><url>
+    <loc>https://mksinicus.github.io/hugo-theme-epignosis/tags/%E6%96%B9%E6%B3%95/</loc>
+  </url><url>
+    <loc>https://mksinicus.github.io/hugo-theme-epignosis/slow-and-steady/</loc>
+  </url><url>
+    <loc>https://mksinicus.github.io/hugo-theme-epignosis/tags/%E9%9A%8F%E7%AC%94/</loc>
+  </url><url>
+    <loc>https://mksinicus.github.io/hugo-theme-epignosis/about/</loc>
+  </url><url>
+    <loc>https://mksinicus.github.io/hugo-theme-epignosis/lastmod-display-test/</loc>
+    <lastmod>2026-12-13T20:00:00+08:00</lastmod>
+  </url><url>
+    <loc>https://mksinicus.github.io/hugo-theme-epignosis/search/</loc>
   </url><url>
     <loc>https://mksinicus.github.io/hugo-theme-epignosis/pages/</loc>
   </url>

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+<head>
+  <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hugo 主题的开发与发布流程 · Epignosis</title>
+<meta name="description" content="知识库 — nous (心灵) · physis (自然) · techne (技艺)">
+
+<link rel="stylesheet" href="/hugo-theme-epignosis/css/main.css">
+
+<link href="/hugo-theme-epignosis/pagefind/pagefind-component-ui.css" rel="stylesheet">
+<script src="/hugo-theme-epignosis/pagefind/pagefind-component-ui.js"></script>
+<pagefind-config bundle-path="/hugo-theme-epignosis/pagefind/"></pagefind-config>
+
+<link rel="alternate" type="application/rss+xml" href="https://mksinicus.github.io/hugo-theme-epignosis/index.xml" title="Epignosis">
+
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="site-header">
+  <div class="header-inner">
+    <a href="/hugo-theme-epignosis/" class="site-title">Epignosis</a>
+    <nav class="site-nav">
+      <a href="/hugo-theme-epignosis/category/nous/" class="nav-link">Nous</a>
+      <a href="/hugo-theme-epignosis/category/physis/" class="nav-link">Physis</a>
+      <a href="/hugo-theme-epignosis/category/techne/" class="nav-link">Techne</a>
+      <a href="/hugo-theme-epignosis/tags/" class="nav-link">Tags</a>
+      <a href="/hugo-theme-epignosis/pages/" class="nav-link">Archive</a>
+      <a href="/hugo-theme-epignosis/about/" class="nav-link">About</a>
+    </nav>
+    <nav class="site-nav site-nav--end">
+      <a href="/hugo-theme-epignosis/search/" class="nav-link">Search</a>
+      <a href="/hugo-theme-epignosis/index.xml" class="nav-link" title="RSS 订阅">RSS</a>
+    </nav>
+  </div>
+</header>
+
+    <main class="site-main">
+      
+<article class="page" data-pagefind-body>
+  <header class="page-header">
+    <h1>Hugo 主题的开发与发布流程</h1>
+    <div class="entry-author" data-pagefind-ignore>
+      
+      
+      <span class="author-name">Test Author</span>
+      
+      
+      <time class="entry-date" datetime="2026-12-13T14:00:00&#43;08:00">2026-12-13</time>
+    </div>
+    <div class="entry-meta" data-pagefind-ignore>
+      
+      <a href="/hugo-theme-epignosis/category/techne/" class="entry-category cat-techne">
+        techne
+      </a>
+      
+      
+      <span class="entry-tags">
+        
+        <a href="/hugo-theme-epignosis/tags/hugo/" class="entry-tag">#Hugo</a>
+        
+        <a href="/hugo-theme-epignosis/tags/%E4%B8%BB%E9%A2%98%E5%BC%80%E5%8F%91/" class="entry-tag">#主题开发</a>
+        
+        <a href="/hugo-theme-epignosis/tags/git/" class="entry-tag">#Git</a>
+        
+      </span>
+      
+    </div>
+    
+  </header>
+
+  
+  <div class="content-area">
+    <aside class="toc" data-pagefind-ignore>
+      <nav id="TableOfContents">
+  <ul>
+    <li><a href="#隔离开发">隔离开发</a></li>
+    <li><a href="#发布路径">发布路径</a></li>
+    <li><a href="#例外情况">例外情况</a></li>
+    <li><a href="#验证">验证</a></li>
+  </ul>
+</nav>
+    </aside>
+    <div class="article-body">
+      <h2 id="隔离开发">隔离开发</h2>
+<p>主题的日常改动放在独立的测试站里进行。测试站通过 <code>themes/</code> 下的 git 检出引用主题仓库，站点自己的内容只用于覆盖各种页面形态：列表、分类、标签、文章、归档和搜索页。</p>
+<h2 id="发布路径">发布路径</h2>
+<p>改动稳定之后，先在主题仓库提交并推送，再到生产站点执行一次拉取。生产站点只跟随远端提交，不在本地直接修改主题文件。这样两边的差异只来自提交历史，排查问题时不会出现“本地改过但没记录”的情况。</p>
+<div class="highlight"><pre tabindex="0" style="color:#586e75;background-color:#eee8d5;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>test site (edit) → commit → push → production site (git pull)
+</span></span></code></pre></div><h2 id="例外情况">例外情况</h2>
+<p>远端不可用时才考虑手工同步，并且同步的应当是同一份提交内容，而不是在生产目录里临时改样式。手工副本只作为过渡，网络恢复后仍以远端提交为准。</p>
+<h2 id="验证">验证</h2>
+<p>主题改动要在测试站里完整构建一次，确认页面与搜索索引都正常，再推送。这与 <a href="/hugo-theme-epignosis/static-search-with-pagefind/" class="bilink">纯前端搜索页</a> 的验证方式一致：构建产物才是判据。</p>
+<div class="warning">
+<strong>不要在生产站改主题</strong><br>
+生产站点的主题目录是只读的部署副本。任何样式或模板调整都应回到测试站完成。
+</div>
+
+      <div class="backlinks" data-pagefind-ignore>
+  <h2>Backlinks</h2>
+  <ul><li><a href="/hugo-theme-epignosis/static-search-with-pagefind/" class="bilink">用 Pagefind 搭一个纯前端搜索页</a></li></ul>
+</div>
+    </div>
+  </div>
+  
+</article>
+
+    </main>
+    <footer class="site-footer">
+  <p>Epignosis · 知识库</p>
+</footer>
+
+  </div>
+  
+  
+  <script src="/hugo-theme-epignosis/js/code-blocks.min.a179e993316c03ca21e6578aa6247f5fed0b79d3dad5b44d6f726aaa0adbd0c2.js" defer></script>
+  
+</body>
+</html>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Search | 站内搜索 on Epignosis</title>
+    <link>https://mksinicus.github.io/hugo-theme-epignosis/search/</link>
+    <description>Recent content in Search | 站内搜索 on Epignosis</description>
+    <generator>Hugo</generator>
+    <language>zh-cn</language>
+    <atom:link href="https://mksinicus.github.io/hugo-theme-epignosis/search/index.xml" rel="self" type="application/rss+xml" />
+  </channel>
+</rss>
