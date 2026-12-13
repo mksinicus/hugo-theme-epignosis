@@ -56,6 +56,10 @@
   flex-wrap: wrap;
 }
 
+.site-nav--end {
+  margin-left: auto;
+}
+
 .nav-link {
   padding: 0.25em 0.6em;
   border-radius: var(--radius-sm);

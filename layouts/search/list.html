@@ -1,0 +1,32 @@
+{{ define "main" }}
+<div class="search-page">
+  <header class="list-header">
+    <h1 class="list-title">{{ .Title }}</h1>
+    {{ with .Content }}<div class="list-description">{{ . }}</div>{{ end }}
+  </header>
+
+  <form class="search-form" id="epi-search-form" role="search" action="{{ "search/" | relURL }}" method="get">
+    <input class="search-input" id="epi-search-input" type="search" name="q"
+           aria-label="搜索关键词" autocomplete="off" spellcheck="false">
+    <button class="search-submit" type="submit">Go</button>
+  </form>
+
+  <p class="search-status" id="epi-search-status" role="status" aria-live="polite"></p>
+
+  <ol class="search-results" id="epi-search-results"></ol>
+
+  <nav class="search-pagination" id="epi-search-pagination" aria-label="搜索结果分页"></nav>
+
+  <noscript><p class="search-status">搜索需要启用 JavaScript。</p></noscript>
+</div>
+
+<div id="epi-search-config" hidden
+     data-pagefind-bundle="{{ "pagefind/" | relURL }}"
+     data-base-url="{{ "/" | relURL }}"></div>
+
+{{ $js := resources.Get "js/search-page.js" }}
+{{ with $js }}
+  {{ $bundle := . | minify | fingerprint }}
+  <script src="{{ $bundle.RelPermalink }}" defer></script>
+{{ end }}
+{{ end }}

@@ -1,8 +1,8 @@
 {{ define "main" }}
-<article class="page">
+<article class="page" data-pagefind-body>
   <header class="page-header">
     <h1>{{ .Title }}</h1>
-    <div class="entry-author">
+    <div class="entry-author" data-pagefind-ignore>
       {{ with .Params.authors }}
       {{ range . }}
       <span class="author-name">{{ . }}</span>
@@ -14,7 +14,7 @@
       {{ end }}
       <time class="entry-date" datetime="{{ .Date.Format "2006-01-02T15:04:05-07:00" }}">{{ .Date.Format "2006-01-02" }}</time>{{ if and (not .Lastmod.IsZero) (ne (.Lastmod.Format "2006-01-02") (.Date.Format "2006-01-02")) }}<span class="entry-updated">, updated <time datetime="{{ .Lastmod.Format "2006-01-02T15:04:05-07:00" }}">{{ .Lastmod.Format "2006-01-02" }}</time></span>{{ end }}
     </div>
-    <div class="entry-meta">
+    <div class="entry-meta" data-pagefind-ignore>
       {{ range .Params.category }}
       <a href="{{ "category/" | relURL }}{{ . }}/" class="entry-category cat-{{ . }}">
         {{ . }}
@@ -29,13 +29,13 @@
       {{ end }}
     </div>
     {{ with .Description }}
-    <p class="entry-summary">{{ . }}</p>
+    <p class="entry-summary" data-pagefind-ignore>{{ . }}</p>
     {{ end }}
   </header>
 
   {{ if .TableOfContents }}
   <div class="content-area">
-    <aside class="toc">
+    <aside class="toc" data-pagefind-ignore>
       {{ .TableOfContents }}
     </aside>
     <div class="article-body">
