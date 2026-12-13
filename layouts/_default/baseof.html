@@ -11,5 +11,9 @@
     </main>
     {{ partial "footer.html" . }}
   </div>
+  {{ $codejs := resources.Get "js/code-blocks.js" }}
+  {{ with $codejs }}
+  <script src="{{ (. | minify | fingerprint).RelPermalink }}" defer></script>
+  {{ end }}
 </body>
 </html>

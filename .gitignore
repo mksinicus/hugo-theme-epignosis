@@ -1,4 +1,5 @@
 .sass-cache/
+scss/_chroma.scss
 node_modules/
 .DS_Store
 exampleSite/hugo_stats.json

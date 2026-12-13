@@ -9,7 +9,7 @@ Live demo: <https://mksinicus.github.io/hugo-theme-epignosis/>
 ## Features
 
 - 🧠 **Knowledge base, not a blog** — flat entries with dates as metadata, no reverse-chronological bias
-- 🔍 **Search everywhere** — [Pagefind](https://pagefind.app/) search box in the nav bar on every page plus a Wikipedia-style hero search on the homepage
+- 🔍 **Search everywhere** — [Pagefind](https://pagefind.app/) search: a dedicated `/search/` page with paginated results from every page, plus a Wikipedia-style hero search on the homepage
 - 🏛️ **Three-category taxonomy** — `physis` (natural world), `techne` (skills), `nous` (mind); color-coded category chips and dedicated term pages
 - 🏷️ **Tag cloud** — frequency-weighted chips on the tags page, with per-tag term listings
 - 🔗 **Bidirectional links** — `{{< bilink >}}` shortcode (validated at build time, `errorf` on a missing target) plus an automatic **Backlinks** section on every entry; only explicit bilinks count, `relref` links do not
@@ -138,6 +138,30 @@ See {{< bilink "other-entry.md" "Custom label" >}}.
 
 All callouts render their inner content through Markdown.
 
+## Code blocks
+
+Every highlighted code block gets a toolbar (script `assets/js/code-blocks.js`, styles `scss/_code.scss`):
+
+- Left: the language name, taken from `code`'s `language-*` / `data-lang`; `code` when the block has no language.
+- Right: two text buttons, `Toggle Wrap` · `Copy Code`, separated by ` · `.
+
+**Wrapping.** Off by default (`white-space: pre`, `word-break: normal`). Toggling adds `is-wrap` to `.code-block`, which switches to `pre-wrap` + `word-break: break-all`. `break-all` alone is enough: Chroma renders each line as a flex row, and with it the `pre` stays flush (`scrollWidth == clientWidth`) even for long unbroken identifiers.
+
+**Wrap markers.** While wrapped, each visual line shows a ↵ at its right end. It is drawn as an SVG data-URI `background-image` on `code`, tiled with `repeat-y`, anchored right, with the tile height set to the line height (`1.5em`); `padding-right` matches the marker width (`1.1em`) so it never lands on the code. This is an approximation: the marker sits on a fixed line grid, so it also appears after hard line breaks and on empty lines, and it stays pinned to the container's right edge rather than following the last character. If you change the code font size or line height, keep the tile height in sync. A precise version would need JS: measure each visual line with `Range.getClientRects()`, group rects by row, and mark only the wrapped ones — recomputed on wrap toggle, resize, and font load.
+
+**Unlabelled blocks.** A fence without a language gets no inline style from Chroma, so it would fall back to the generic page background. To keep the two identical, `scripts/build-css.nu` runs `hugo gen chromastyles --style <site scheme>` (the scheme is read from `markup.highlight.style` in the site config, defaulting to `solarized-light`), writes the generated `/* Background */` rule into `scss/_chroma.scss` as `%chromastyle`, and `.code-block pre` extends it. The values therefore come from the installed Hugo binary and the configured scheme: a Hugo update or a scheme change is picked up on the next CSS build, and both kinds of block move together. `scss/_chroma.scss` is generated and gitignored.
+
+**Copy.** Uses the Clipboard API, falling back to `execCommand` on insecure origins (e.g. plain-HTTP LAN access); the button shows `Copied` briefly.
+
+## Search page
+
+`/search/` is a standalone search page (`layouts/search/list.html`, `assets/js/search-page.js`, `scss/_search.scss`). It is pure front-end over the Pagefind index that the build produces in `public/pagefind/`, so it only works on a fully built site — `hugo server` alone leaves the index missing and the page says so.
+
+- Ten results per page, with the query and page number in the URL (`?q=…&page=N`), so results are refreshable and shareable.
+- Distinct messages for an empty result set and a missing index; CJK input is debounced.
+- Only entry content is indexed: the `<article>` in `layouts/_default/single.html` carries `data-pagefind-body`, while author, date, tags, summary, TOC and backlinks carry `data-pagefind-ignore`. Tags, category, archive and search pages never enter the index.
+- The nav bar carries no search box: categories and Tags / Archive / About sit on the left, Search and RSS on the right. The Pagefind component assets stay in `head.html` for the homepage hero search.
+
 ## Build
 
 The theme ships Nushell scripts; run them from the theme directory:
@@ -173,9 +197,10 @@ hugo-theme-epignosis/
 │   ├── _default/_markup/  # link & image render hooks
 │   ├── pages/        # Archive (all-pages) listing
 │   ├── partials/     # nav, head, footer, backlinks
+│   ├── search/       # Standalone /search/ page
 │   ├── shortcodes/   # 15 shortcodes
 │   └── tags/         # tag cloud + term listing
-├── scss/             # SCSS source (_colors, _fonts, _shared, _layout, _home, _pagefind)
+├── scss/             # SCSS source (_colors, _fonts, _shared, _layout, _home, _pagefind, _code, _search)
 ├── scripts/          # Nushell build scripts
 ├── static/           # Compiled CSS + favicon
 └── docs/             # Built example site (GitHub Pages output)
@@ -183,7 +208,7 @@ hugo-theme-epignosis/
 
 ## Styling & theming
 
-- Single-file compiled CSS: `static/css/main.css`. Edit the SCSS sources under `scss/`, then run `nu scripts/build-css.nu`.
+- Single-file compiled CSS: `static/css/main.css`. Edit the SCSS sources under `scss/`, then run `nu scripts/build-css.nu`. That script also regenerates `scss/_chroma.scss` (Chroma's base colours for unlabelled code blocks, see *Code blocks*) before compiling; the file is gitignored, so never edit it by hand.
 - Colors are CSS custom properties in `:root` (`scss/_colors.scss`) — accent, surfaces, callout colors, max widths and the rest are all overridable there.
 - CJK rules live in `scss/_fonts.scss`: font stacks are scoped with `[lang^="zh"]` / `[lang^="ja"]` attribute selectors so they fire for `zh-cn`/`ja-JP` documents without touching code/math fonts; `span.cem` renders the dot-under emphasis mark (print falls back to `text-emphasis`); `del` in Chinese/Japanese text draws a single rule instead of strikethrough.
 
