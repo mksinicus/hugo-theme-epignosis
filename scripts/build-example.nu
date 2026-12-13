@@ -5,40 +5,24 @@
 # Builds the exampleSite with Hugo + Pagefind, then replaces docs/ with the output.
 # The docs/ directory is served by GitHub Pages.
 
+use ./build-css.nu [build]
+
 export def main [] {
-  build
+  build-example
 }
 
-export def build [] {
+export def build-example [] {
   # Resolve paths relative to the script directory ($env.FILE_PWD is set when running a .nu file)
   let scripts_dir = ($env.FILE_PWD? | default (pwd))
   let repo_root = ($scripts_dir | path dirname)
   let example_dir = ([$repo_root 'exampleSite'] | path join)
+  let config = ([$example_dir 'hugo.toml'] | path join)
   let public_dir = ([$example_dir 'public'] | path join)
   let docs_dir = ([$repo_root 'docs'] | path join)
-  let scss_dir = ([$repo_root 'scss'] | path join)
-  let css_dir = ([$repo_root 'static' 'css'] | path join)
-  build-css $scss_dir $css_dir
+  build $config
   build-site $example_dir $repo_root
   build-search $example_dir $public_dir
   deploy-docs $public_dir $docs_dir
-}
-
-# ── CSS ──────────────────────────────────────────────
-
-def 'build-css' [scss_dir: string, css_dir: string] {
-  print "🔨 Compiling CSS..."
-  mkdir $css_dir
-
-  let main_src = ([$scss_dir 'main.scss'] | path join)
-  let main_out = ([$css_dir 'main.css'] | path join)
-
-  let css = (^sass --no-source-map $main_src)
-  let minified = ($css | ^cleancss -O2 --format beautify)
-  $minified | save -f $main_out
-
-  let len = ($minified | str length)
-  print $"  main.css: ($len) bytes"
 }
 
 # ── Hugo ─────────────────────────────────────────────

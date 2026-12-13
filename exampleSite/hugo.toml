@@ -4,6 +4,9 @@ defaultContentLanguage = "zh"
 title = "Epignosis"
 theme = "hugo-theme-epignosis"
 
+buildFuture = true
+
+# 平面化内容结构：所有条目直接放在 content/ 根目录，由 taxonomy 组织。
 [taxonomies]
   tag = "tags"
   category = "category"
@@ -14,6 +17,13 @@ theme = "hugo-theme-epignosis"
 [build]
   writeStats = true
 
+# 只使用 front matter 中显式写出的 lastmod
+[frontmatter]
+  lastmod = ["lastmod"]
+
 [markup]
   [markup.highlight]
     style = "solarized-light"
+  [markup.goldmark.extensions.cjk]
+    enable = true
+    eastAsianLineBreaks = true

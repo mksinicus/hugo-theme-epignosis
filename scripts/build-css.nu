@@ -1,6 +1,6 @@
 #!/usr/bin/env nu
 
-# Epignosis — CSS Build Script
+# Epignosis — CSS module
 # Compile SCSS → CSS → Minify → Deploy to theme static/
 #
 # Before compiling, the base colours of the code highlighting scheme are
@@ -8,22 +8,25 @@
 # Highlighted blocks get those colours as inline styles from Chroma; blocks
 # without a language get them from %chromastyle. Generating them keeps the two
 # in sync across Hugo updates and colour-scheme changes.
+#
+# The colour scheme is read from the site config passed in by the caller; there
+# is no guessing. Run directly to build for the site two levels up:
+#   nu scripts/build-css.nu [path/to/hugo.toml]
 
 const THEME_DIR = ('.' | path expand)
 const SCSS_DIR = ([$THEME_DIR 'scss'] | path join)
 const CSS_DIR = ([$THEME_DIR 'static' 'css'] | path join)
 const CHROMA_PARTIAL = ([$THEME_DIR 'scss' '_chroma.scss'] | path join)
-const DEFAULT_STYLE = 'solarized-light'
 
-export def main [] {
-  build
+export def main [site_config: path = '../../hugo.toml'] {
+  build $site_config
 }
 
-export def build [] {
+export def build [site_config: path] {
   print "🔨 Epignosis CSS..."
   mkdir $CSS_DIR
 
-  let style = (chroma-style)
+  let style = (chroma-style $site_config)
   generate-chroma-partial $style
 
   let main_src = ([$SCSS_DIR 'main.scss'] | path join)
@@ -34,27 +37,24 @@ export def build [] {
   $minified | save -f $main_out
 
   let len = ($minified | str length)
-  print ("  Chroma style: " + $style)
+  print $"  Chroma style: ($style) — from ($site_config)"
   print ("  Done: main.css " + ($len | into string) + " bytes")
 }
 
-# Colour scheme name from the site config (two levels up), else exampleSite,
-# else the theme default.
-export def chroma-style [] {
-  let candidates = [
-    ([$THEME_DIR '..' '..' 'hugo.toml'] | path join | path expand)
-    ([$THEME_DIR 'exampleSite' 'hugo.toml'] | path join)
-  ]
-  for cfg in $candidates {
-    if ($cfg | path exists) {
-      let doc = (open $cfg)
-      let style = (try { $doc.markup.highlight.style } catch { null })
-      if $style != null and (($style | describe) == 'string') {
-        return $style
-      }
-    }
+# Colour scheme named by markup.highlight.style in the given site config.
+export def chroma-style [site_config: path] {
+  if not ($site_config | path exists) {
+    error make {msg: $"site config not found: ($site_config)"}
   }
-  $DEFAULT_STYLE
+
+  let doc = (open $site_config)
+  let style = (try { $doc.markup.highlight.style } catch { null })
+
+  if $style == null or (($style | describe) != 'string') {
+    error make {msg: $"markup.highlight.style is not set in ($site_config); set it to the Chroma style the site uses"}
+  }
+
+  $style
 }
 
 # Write scss/_chroma.scss holding Chroma's `/* Background */` rule as

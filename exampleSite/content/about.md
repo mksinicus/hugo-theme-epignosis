@@ -1,16 +1,15 @@
 ---
-title: "About"
-date: 2026-06-12
+title: "关于"
+date: "2026-12-13T10:00:00+08:00"
+authors: ["Test Author"]
+category: ["nous"]
+public: true
 ---
 
-Epignosis（ἐπίγνωσις）—— a Hugo theme for building personal knowledge bases.
+## 这是什么
 
-Built with:
-- **Three‑tier classification**: Nous (mind), Physis (nature), Techne (craft)
-- **Pagefind** for search
-- **Goldmark** for Markdown rendering
+这是一个 Hugo 主题的开发测试站，内容全部为演示文本，不包含任何私人资料。
 
-## See also
+## 用途
 
-- {{< bilink "change-npm-global-install-directory.md" >}} — techne 示例条目
-- [少女歌剧 Revue Starlight]({{< relref "shoujo-kageki-revue-starlight.md" >}}) — 这条 relref 不应生成 backlink
+主题的模板、样式和搜索页都在这里迭代。稳定之后推送到主题仓库，再由生产站点拉取。

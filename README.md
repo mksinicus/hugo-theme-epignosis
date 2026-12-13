@@ -149,7 +149,7 @@ Every highlighted code block gets a toolbar (script `assets/js/code-blocks.js`, 
 
 **Wrap markers.** While wrapped, each visual line shows a ↵ at its right end. It is drawn as an SVG data-URI `background-image` on `code`, tiled with `repeat-y`, anchored right, with the tile height set to the line height (`1.5em`); `padding-right` matches the marker width (`1.1em`) so it never lands on the code. This is an approximation: the marker sits on a fixed line grid, so it also appears after hard line breaks and on empty lines, and it stays pinned to the container's right edge rather than following the last character. If you change the code font size or line height, keep the tile height in sync. A precise version would need JS: measure each visual line with `Range.getClientRects()`, group rects by row, and mark only the wrapped ones — recomputed on wrap toggle, resize, and font load.
 
-**Unlabelled blocks.** A fence without a language gets no inline style from Chroma, so it would fall back to the generic page background. To keep the two identical, `scripts/build-css.nu` runs `hugo gen chromastyles --style <site scheme>` (the scheme is read from `markup.highlight.style` in the site config, defaulting to `solarized-light`), writes the generated `/* Background */` rule into `scss/_chroma.scss` as `%chromastyle`, and `.code-block pre` extends it. The values therefore come from the installed Hugo binary and the configured scheme: a Hugo update or a scheme change is picked up on the next CSS build, and both kinds of block move together. `scss/_chroma.scss` is generated and gitignored.
+**Unlabelled blocks.** A fence without a language gets no inline style from Chroma, so it would fall back to the generic page background. To keep the two identical, `scripts/build-css.nu` runs `hugo gen chromastyles --style <site scheme>`, writes the generated `/* Background */` rule into `scss/_chroma.scss` as `%chromastyle`, and `.code-block pre` extends it. The scheme is read from `markup.highlight.style` in the site config, which the caller passes in — there is no guessing and no fallback, a config without that key fails the build with a clear message. The values therefore come from the installed Hugo binary and the configured scheme: a Hugo update or a scheme change is picked up on the next CSS build, and both kinds of block move together. `scss/_chroma.scss` is generated and gitignored.
 
 **Copy.** Uses the Clipboard API, falling back to `execCommand` on insecure origins (e.g. plain-HTTP LAN access); the button shows `Copied` briefly.
 
@@ -170,6 +170,12 @@ The theme ships Nushell scripts; run them from the theme directory:
 nu scripts/build-css.nu      # SCSS → static/css/main.css (sass + cleancss)
 nu scripts/build.nu          # full site: CSS → Hugo → Pagefind
 nu scripts/build-example.nu  # rebuild exampleSite & publish it into docs/ (GitHub Pages)
+```
+
+`build-css.nu` is also a Nushell module: `build.nu` and `build-example.nu` import its `build` command and hand it the site config they build for (`../../hugo.toml` and `exampleSite/hugo.toml`), so the CSS pipeline exists in exactly one place. Run directly, it defaults to `../../hugo.toml`:
+
+```bash
+nu scripts/build-css.nu path/to/hugo.toml
 ```
 
 `build.nu` compiles the CSS, runs Hugo against the site **two levels up** (`../..`), then indexes `public/` with Pagefind. If you are developing a site that vendors this theme, run it from the theme folder or replicate the steps (CSS → `hugo` → `pagefind --site public --output-subdir pagefind`).
@@ -208,7 +214,7 @@ hugo-theme-epignosis/
 
 ## Styling & theming
 
-- Single-file compiled CSS: `static/css/main.css`. Edit the SCSS sources under `scss/`, then run `nu scripts/build-css.nu`. That script also regenerates `scss/_chroma.scss` (Chroma's base colours for unlabelled code blocks, see *Code blocks*) before compiling; the file is gitignored, so never edit it by hand.
+- Single-file compiled CSS: `static/css/main.css`. Edit the SCSS sources under `scss/`, then run `nu scripts/build-css.nu [site config]`. That script also regenerates `scss/_chroma.scss` (Chroma's base colours for unlabelled code blocks, see *Code blocks*) before compiling; the file is gitignored, so never edit it by hand.
 - Colors are CSS custom properties in `:root` (`scss/_colors.scss`) — accent, surfaces, callout colors, max widths and the rest are all overridable there.
 - CJK rules live in `scss/_fonts.scss`: font stacks are scoped with `[lang^="zh"]` / `[lang^="ja"]` attribute selectors so they fire for `zh-cn`/`ja-JP` documents without touching code/math fonts; `span.cem` renders the dot-under emphasis mark (print falls back to `text-emphasis`); `del` in Chinese/Japanese text draws a single rule instead of strikethrough.
 
