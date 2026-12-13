@@ -67,10 +67,10 @@
     copyButton.className = "code-btn";
     copyButton.textContent = "Copy Code";
 
+    // Decorative separator: drawn by CSS (::before), no text node to select or copy.
     const separator = document.createElement("span");
     separator.className = "code-sep";
     separator.setAttribute("aria-hidden", "true");
-    separator.textContent = "·";
 
     actions.append(wrapButton, separator, copyButton);
     toolbar.append(lang, actions);

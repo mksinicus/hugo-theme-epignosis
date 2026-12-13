@@ -62,8 +62,13 @@
   gap: 0.25rem;
 }
 
+// Decorative dot between the buttons; generated so it is never selected or copied.
 .code-sep {
   color: #bbb;
+
+  &::before {
+    content: "·";
+  }
 }
 
 .code-btn {

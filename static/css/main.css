@@ -852,6 +852,9 @@ pagefind-modal-trigger::part(button):hover {
 .code-sep {
   color: #bbb
 }
+.code-sep::before {
+  content: "·"
+}
 .code-btn {
   appearance: none;
   padding: 0;
