@@ -15,5 +15,12 @@
       <guid>https://mksinicus.github.io/hugo-theme-epignosis/slow-and-steady/</guid>
       <description>&lt;h2 id=&#34;快与慢&#34;&gt;快与慢&lt;/h2&gt;&#xA;&lt;p&gt;把事情做完和把事情做好，往往不是同一条路径。快的做法先给出一个能运行的版本，慢的做法先把边界想清楚，再决定改哪里、不改哪里。前者适合试探，后者适合收尾。&lt;/p&gt;&#xA;&lt;h2 id=&#34;边界感&#34;&gt;边界感&lt;/h2&gt;&#xA;&lt;p&gt;慢并不等于拖延。它指的是动手之前先确认范围：要改哪些文件、会影响哪些页面、失败了怎么退回。范围清楚了，执行反而可以很快。&lt;/p&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;真正的效率，来自少做不需要做的事。&lt;/p&gt;&#xA;&lt;/blockquote&gt;&#xA;&lt;h2 id=&#34;复核&#34;&gt;复核&lt;/h2&gt;&#xA;&lt;p&gt;改动完成后，用产物核对，而不是凭过程推断。构建成功不等于功能成功，命令退出码为零也不等于结果正确。把复核当成流程的一部分，而不是额外负担。&lt;/p&gt;</description>
     </item>
+    <item>
+      <title>Date 浮栏测试：九月方法</title>
+      <link>https://mksinicus.github.io/hugo-theme-epignosis/date-nav-test-05/</link>
+      <pubDate>Sat, 12 Sep 2026 16:00:00 +0800</pubDate>
+      <guid>https://mksinicus.github.io/hugo-theme-epignosis/date-nav-test-05/</guid>
+      <description>&lt;p&gt;九月条目，观察月份列表顺序。&lt;/p&gt;</description>
+    </item>
   </channel>
 </rss>

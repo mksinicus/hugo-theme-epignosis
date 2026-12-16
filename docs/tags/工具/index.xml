@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>工具 on Epignosis</title>
+    <link>https://mksinicus.github.io/hugo-theme-epignosis/tags/%E5%B7%A5%E5%85%B7/</link>
+    <description>Recent content in 工具 on Epignosis</description>
+    <generator>Hugo</generator>
+    <language>zh-cn</language>
+    <lastBuildDate>Mon, 01 Jan 0001 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://mksinicus.github.io/hugo-theme-epignosis/tags/%E5%B7%A5%E5%85%B7/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Date 浮栏测试：十一月新工具</title>
+      <link>https://mksinicus.github.io/hugo-theme-epignosis/date-nav-test-08/</link>
+      <pubDate>Fri, 20 Nov 2026 13:00:00 +0800</pubDate>
+      <guid>https://mksinicus.github.io/hugo-theme-epignosis/date-nav-test-08/</guid>
+      <description>&lt;p&gt;十一月条目，与已有的十一月条目一起检验浮栏。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Date 浮栏测试：去年夏末</title>
+      <link>https://mksinicus.github.io/hugo-theme-epignosis/date-nav-test-10/</link>
+      <pubDate>Tue, 19 Aug 2025 14:30:00 +0800</pubDate>
+      <guid>https://mksinicus.github.io/hugo-theme-epignosis/date-nav-test-10/</guid>
+      <description>&lt;p&gt;同属 2025 年的另一条，观察年份下拉里的月份列表。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Date 浮栏测试：2025 五月</title>
+      <link>https://mksinicus.github.io/hugo-theme-epignosis/date-nav-test-15/</link>
+      <pubDate>Fri, 16 May 2025 16:20:00 +0800</pubDate>
+      <guid>https://mksinicus.github.io/hugo-theme-epignosis/date-nav-test-15/</guid>
+      <description>&lt;p&gt;2025 年五月的测试条目。&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

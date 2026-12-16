@@ -15,5 +15,33 @@
       <guid>https://mksinicus.github.io/hugo-theme-epignosis/static-site-tradeoffs/</guid>
       <description>&lt;h2 id=&#34;构建期与请求期&#34;&gt;构建期与请求期&lt;/h2&gt;&#xA;&lt;p&gt;静态站点把大部分计算挪到构建期：模板渲染、语法高亮、索引生成都在发布前完成。请求期只剩文件传输，因此响应稳定，也容易缓存。代价是内容更新必须重新构建，搜索索引也要跟着重跑。&lt;/p&gt;&#xA;&lt;h2 id=&#34;索引体积&#34;&gt;索引体积&lt;/h2&gt;&#xA;&lt;p&gt;索引不是越小越好。按块切分会增加文件数量，但每次查询只需加载命中的片段，首屏开销反而更低。对于以长文为主的知识库，这种交换通常是值得的。&lt;/p&gt;&#xA;&lt;h2 id=&#34;缓存边界&#34;&gt;缓存边界&lt;/h2&gt;&#xA;&lt;p&gt;静态文件的缓存策略简单，指纹化的资源可以长期缓存，HTML 则适合较短的缓存时间。搜索索引属于构建产物，更新后文件名变化不大，部署时要注意避免浏览器继续使用旧索引。&lt;/p&gt;&#xA;&lt;h2 id=&#34;结论&#34;&gt;结论&lt;/h2&gt;&#xA;&lt;p&gt;静态站点适合更新频率可控、以阅读为主的内容。需要频繁交互或实时数据时，仍然要引入后端服务。&lt;/p&gt;</description>
     </item>
+    <item>
+      <title>Date 浮栏测试：十月终篇</title>
+      <link>https://mksinicus.github.io/hugo-theme-epignosis/date-nav-test-07/</link>
+      <pubDate>Thu, 29 Oct 2026 22:10:00 +0800</pubDate>
+      <guid>https://mksinicus.github.io/hugo-theme-epignosis/date-nav-test-07/</guid>
+      <description>&lt;p&gt;十月第二条，确认锚点位置。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Date 浮栏测试：八月自然观察</title>
+      <link>https://mksinicus.github.io/hugo-theme-epignosis/date-nav-test-04/</link>
+      <pubDate>Fri, 21 Aug 2026 07:45:00 +0800</pubDate>
+      <guid>https://mksinicus.github.io/hugo-theme-epignosis/date-nav-test-04/</guid>
+      <description>&lt;p&gt;八月第二条，覆盖 physis 分类与自然标签。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Date 浮栏测试：2025 六月</title>
+      <link>https://mksinicus.github.io/hugo-theme-epignosis/date-nav-test-16/</link>
+      <pubDate>Mon, 09 Jun 2025 13:00:00 +0800</pubDate>
+      <guid>https://mksinicus.github.io/hugo-theme-epignosis/date-nav-test-16/</guid>
+      <description>&lt;p&gt;2025 年六月的测试条目。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Date 浮栏测试：2025 三月</title>
+      <link>https://mksinicus.github.io/hugo-theme-epignosis/date-nav-test-13/</link>
+      <pubDate>Tue, 11 Mar 2025 14:00:00 +0800</pubDate>
+      <guid>https://mksinicus.github.io/hugo-theme-epignosis/date-nav-test-13/</guid>
+      <description>&lt;p&gt;2025 年三月的测试条目。&lt;/p&gt;</description>
+    </item>
   </channel>
 </rss>

@@ -6,8 +6,22 @@
     <description>Recent content in 测试 on Epignosis</description>
     <generator>Hugo</generator>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 13 Dec 2026 20:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 01:05:00 +0800</lastBuildDate>
     <atom:link href="https://mksinicus.github.io/hugo-theme-epignosis/tags/%E6%B5%8B%E8%AF%95/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Markup Display Test (English)</title>
+      <link>https://mksinicus.github.io/hugo-theme-epignosis/markup-test-en/</link>
+      <pubDate>Thu, 17 Dec 2026 01:35:00 +0800</pubDate>
+      <guid>https://mksinicus.github.io/hugo-theme-epignosis/markup-test-en/</guid>
+      <description>&lt;p&gt;This page checks how the theme renders common markup. The title is the page &lt;code&gt;&amp;lt;h1&amp;gt;&lt;/code&gt;; the body starts at &lt;code&gt;&amp;lt;h2&amp;gt;&lt;/code&gt;.&lt;/p&gt;&#xA;&lt;h2 id=&#34;heading-levels&#34;&gt;Heading Levels&lt;/h2&gt;&#xA;&lt;h3 id=&#34;third-level-heading&#34;&gt;Third-level heading&lt;/h3&gt;&#xA;&lt;h4 id=&#34;fourth-level-heading&#34;&gt;Fourth-level heading&lt;/h4&gt;&#xA;&lt;h5 id=&#34;fifth-level-heading&#34;&gt;Fifth-level heading&lt;/h5&gt;&#xA;&lt;h6 id=&#34;sixth-level-heading&#34;&gt;Sixth-level heading&lt;/h6&gt;&#xA;&lt;h2 id=&#34;paragraphs-and-line-breaks&#34;&gt;Paragraphs and Line Breaks&lt;/h2&gt;&#xA;&lt;p&gt;A normal paragraph. First sentence. Second sentence. Chinese punctuation: “double quotes”, ‘single quotes’, ——em dash, ……ellipsis.&lt;/p&gt;&#xA;&lt;p&gt;English punctuation: &amp;ldquo;double quotes&amp;rdquo;, &amp;lsquo;single quotes&amp;rsquo;, em-dash &amp;mdash; and en-dash &amp;ndash;, ellipsis &amp;hellip;&lt;/p&gt;&#xA;&lt;p&gt;This line ends with two spaces,&lt;br&gt;&#xA;so this is a hard line break.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Markup 显示测试</title>
+      <link>https://mksinicus.github.io/hugo-theme-epignosis/markup-test/</link>
+      <pubDate>Wed, 16 Dec 2026 22:35:00 +0800</pubDate>
+      <guid>https://mksinicus.github.io/hugo-theme-epignosis/markup-test/</guid>
+      <description>&lt;p&gt;本页用来核对主题对常用 markup 的渲染效果。标题为页面 &lt;code&gt;&amp;lt;h1&amp;gt;&lt;/code&gt;，正文从 &lt;code&gt;&amp;lt;h2&amp;gt;&lt;/code&gt; 起。&lt;/p&gt;&#xA;&lt;h2 id=&#34;标题层级&#34;&gt;标题层级&lt;/h2&gt;&#xA;&lt;h3 id=&#34;三级标题&#34;&gt;三级标题&lt;/h3&gt;&#xA;&lt;h4 id=&#34;四级标题&#34;&gt;四级标题&lt;/h4&gt;&#xA;&lt;h5 id=&#34;五级标题&#34;&gt;五级标题&lt;/h5&gt;&#xA;&lt;h6 id=&#34;六级标题&#34;&gt;六级标题&lt;/h6&gt;&#xA;&lt;h2 id=&#34;段落与换行&#34;&gt;段落与换行&lt;/h2&gt;&#xA;&lt;p&gt;普通段落。第一句。第二句。中文标点测试：“双引号”、‘单引号’、——破折号、……省略号。&lt;/p&gt;&#xA;&lt;p&gt;英文标点测试：&amp;ldquo;double quotes&amp;rdquo;, &amp;lsquo;single quotes&amp;rsquo;, em-dash &amp;mdash; and en-dash &amp;ndash;, ellipsis &amp;hellip;&lt;/p&gt;&#xA;&lt;p&gt;这一行结尾有两个空格，&lt;br&gt;&#xA;所以这里强制换行。&lt;/p&gt;&#xA;&lt;p&gt;这一行之后是普通软换行，&#xA;应当按 CJK 规则合并为同一段。&lt;/p&gt;&#xA;&lt;h2 id=&#34;行内强调&#34;&gt;行内强调&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;斜体：&lt;em&gt;emphasis&lt;/em&gt;&lt;/li&gt;&#xA;&lt;li&gt;粗体：&lt;strong&gt;strong&lt;/strong&gt;&lt;/li&gt;&#xA;&lt;li&gt;粗斜体：&lt;em&gt;&lt;strong&gt;strong emphasis&lt;/strong&gt;&lt;/em&gt;&lt;/li&gt;&#xA;&lt;li&gt;删除线：&lt;del&gt;strikethrough&lt;/del&gt;&lt;/li&gt;&#xA;&lt;li&gt;行内代码：&lt;code&gt;inline code&lt;/code&gt;&lt;/li&gt;&#xA;&lt;li&gt;小写大写（小号大写字母）：&lt;span class=&#34;sc&#34;&gt;Small Caps&lt;/span&gt;，并排普通文字&lt;/li&gt;&#xA;&lt;li&gt;上下标语法：Goldmark 未启用，&lt;code&gt;H~2~O&lt;/code&gt; 的单波浪线会被当作删除线，&lt;code&gt;x^2^&lt;/code&gt; 原样输出&lt;/li&gt;&#xA;&lt;li&gt;外部链接：&lt;a href=&#34;https://example.com&#34;&gt;Example&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;站内链接：&lt;a href=&#34;https://mksinicus.github.io/hugo-theme-epignosis/about/&#34;&gt;关于本站&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;自动链接：https://example.com&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;cjk-着重号&#34;&gt;CJK 着重号&lt;/h2&gt;&#xA;&lt;p&gt;手动使用 &lt;code&gt;em.cem&lt;/code&gt;（raw HTML）时，将着重号直接写在源码里。下面这段说明文字故意写得长一些，使它至少折成三行，从而可以观察标准 CSS 的 text-emphasis 是否会影响行高、基线以及相邻行的间距：&lt;em class=&#34;cem&#34;&gt;这一段需要重点强调&lt;/em&gt;。随后再补充一些普通文字，确保强调部分前后都处在多行段落中，而不是孤零零的一行。&lt;/p&gt;&#xA;&lt;p&gt;自动转换候选是一个内部全部由 CJK 字符组成的普通 em：&lt;em&gt;这段文字未来会由脚本自动加上着重号类&lt;/em&gt;。这一段同样保持足够长度，让它自然折成三行以上，用来检查将来自动添加类之后文本流中的行距表现是否与手动写法一致，并确认普通斜体与着重号版本在换行处不会出现额外的上下偏移。&lt;/p&gt;&#xA;&lt;p&gt;不应转换的例子是一个同时含有中文和拉丁字母的混合 em：&lt;em&gt;中文与 English 混合 emphasis&lt;/em&gt;。这里继续加入足够多的说明文字，使整个段落至少占三行，以便对比混合内容保持斜体时，与前后全部为 CJK 字符的着重号示例在行距和排版上有什么区别，并确认脚本判断条件不会误伤这类混合强调。&lt;/p&gt;&#xA;&lt;h2 id=&#34;列表&#34;&gt;列表&lt;/h2&gt;&#xA;&lt;p&gt;无序列表：&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;第一项&lt;/li&gt;&#xA;&lt;li&gt;第二项&#xA;&lt;ul&gt;&#xA;&lt;li&gt;嵌套项 A&lt;/li&gt;&#xA;&lt;li&gt;嵌套项 B&#xA;&lt;ul&gt;&#xA;&lt;li&gt;三级嵌套&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;第三项&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;有序列表：&lt;/p&gt;</description>
+    </item>
     <item>
       <title>代码块工具条测试</title>
       <link>https://mksinicus.github.io/hugo-theme-epignosis/code-block-test/</link>
@@ -16,11 +30,137 @@
       <description>&lt;h2 id=&#34;带语言&#34;&gt;带语言&lt;/h2&gt;&#xA;&lt;p&gt;下面的代码块应显示语言名 &lt;code&gt;js&lt;/code&gt;，默认不换行。&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#586e75;background-color:#eee8d5;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-js&#34; data-lang=&#34;js&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#859900&#34;&gt;const&lt;/span&gt; &lt;span style=&#34;color:#268bd2&#34;&gt;message&lt;/span&gt; = &lt;span style=&#34;color:#2aa198&#34;&gt;&amp;#34;This is a deliberately long single line used to check the Toggle Wrap button: aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&amp;#34;&lt;/span&gt;;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#268bd2&#34;&gt;console&lt;/span&gt;.&lt;span style=&#34;color:#268bd2&#34;&gt;log&lt;/span&gt;(&lt;span style=&#34;color:#268bd2&#34;&gt;message&lt;/span&gt;);&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h2 id=&#34;不带语言&#34;&gt;不带语言&lt;/h2&gt;&#xA;&lt;p&gt;这个代码块没有指定语言，左上角应显示 &lt;code&gt;code&lt;/code&gt;。&lt;/p&gt;&#xA;&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;plain text line one&#xA;plain text line two&#xA;&lt;/code&gt;&lt;/pre&gt;&lt;h2 id=&#34;其他语言&#34;&gt;其他语言&lt;/h2&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#586e75;background-color:#eee8d5;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-python&#34; data-lang=&#34;python&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#cb4b16&#34;&gt;print&lt;/span&gt;(&lt;span style=&#34;color:#2aa198&#34;&gt;&amp;#34;hello&amp;#34;&lt;/span&gt;)&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description>
     </item>
     <item>
+      <title>Date 浮栏测试：十一月新工具</title>
+      <link>https://mksinicus.github.io/hugo-theme-epignosis/date-nav-test-08/</link>
+      <pubDate>Fri, 20 Nov 2026 13:00:00 +0800</pubDate>
+      <guid>https://mksinicus.github.io/hugo-theme-epignosis/date-nav-test-08/</guid>
+      <description>&lt;p&gt;十一月条目，与已有的十一月条目一起检验浮栏。&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Lastmod 显示测试</title>
       <link>https://mksinicus.github.io/hugo-theme-epignosis/lastmod-display-test/</link>
       <pubDate>Sun, 01 Nov 2026 10:00:00 +0800</pubDate>
       <guid>https://mksinicus.github.io/hugo-theme-epignosis/lastmod-display-test/</guid>
       <description>&lt;h2 id=&#34;用途&#34;&gt;用途&lt;/h2&gt;&#xA;&lt;p&gt;这个页面用于检查文章头部的日期显示。&lt;code&gt;date&lt;/code&gt; 与 &lt;code&gt;lastmod&lt;/code&gt; 不在同一天时，日期后面会出现 &lt;code&gt;, updated &amp;lt;日期&amp;gt;&lt;/code&gt;。&lt;/p&gt;&#xA;&lt;h2 id=&#34;当前取值&#34;&gt;当前取值&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;code&gt;date&lt;/code&gt;：2026-11-01&lt;/li&gt;&#xA;&lt;li&gt;&lt;code&gt;lastmod&lt;/code&gt;：2026-12-13&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;预期显示：&lt;code&gt;2026-11-01, updated 2026-12-13&lt;/code&gt;。&lt;/p&gt;&#xA;&lt;h2 id=&#34;同日情况&#34;&gt;同日情况&lt;/h2&gt;&#xA;&lt;p&gt;若 &lt;code&gt;lastmod&lt;/code&gt; 与 &lt;code&gt;date&lt;/code&gt; 是同一天，后缀应当省略，只显示原始日期。这一条用于以后回归检查。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Date 浮栏测试：十月终篇</title>
+      <link>https://mksinicus.github.io/hugo-theme-epignosis/date-nav-test-07/</link>
+      <pubDate>Thu, 29 Oct 2026 22:10:00 +0800</pubDate>
+      <guid>https://mksinicus.github.io/hugo-theme-epignosis/date-nav-test-07/</guid>
+      <description>&lt;p&gt;十月第二条，确认锚点位置。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Date 浮栏测试：十月思考</title>
+      <link>https://mksinicus.github.io/hugo-theme-epignosis/date-nav-test-06/</link>
+      <pubDate>Sat, 03 Oct 2026 20:00:00 +0800</pubDate>
+      <guid>https://mksinicus.github.io/hugo-theme-epignosis/date-nav-test-06/</guid>
+      <description>&lt;p&gt;十月条目，观察跨月跳转。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Date 浮栏测试：九月方法</title>
+      <link>https://mksinicus.github.io/hugo-theme-epignosis/date-nav-test-05/</link>
+      <pubDate>Sat, 12 Sep 2026 16:00:00 +0800</pubDate>
+      <guid>https://mksinicus.github.io/hugo-theme-epignosis/date-nav-test-05/</guid>
+      <description>&lt;p&gt;九月条目，观察月份列表顺序。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Date 浮栏测试：八月自然观察</title>
+      <link>https://mksinicus.github.io/hugo-theme-epignosis/date-nav-test-04/</link>
+      <pubDate>Fri, 21 Aug 2026 07:45:00 +0800</pubDate>
+      <guid>https://mksinicus.github.io/hugo-theme-epignosis/date-nav-test-04/</guid>
+      <description>&lt;p&gt;八月第二条，覆盖 physis 分类与自然标签。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Date 浮栏测试：八月技术笔记</title>
+      <link>https://mksinicus.github.io/hugo-theme-epignosis/date-nav-test-03/</link>
+      <pubDate>Thu, 06 Aug 2026 11:20:00 +0800</pubDate>
+      <guid>https://mksinicus.github.io/hugo-theme-epignosis/date-nav-test-03/</guid>
+      <description>&lt;p&gt;用于观察八月条目与标签页里的 Date 浮栏。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Date 浮栏测试：五月随笔二</title>
+      <link>https://mksinicus.github.io/hugo-theme-epignosis/date-nav-test-02/</link>
+      <pubDate>Thu, 28 May 2026 18:30:00 +0800</pubDate>
+      <guid>https://mksinicus.github.io/hugo-theme-epignosis/date-nav-test-02/</guid>
+      <description>&lt;p&gt;五月第二条，用于观察同月多条时锚点落在月内最后一条。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Date 浮栏测试：五月随笔一</title>
+      <link>https://mksinicus.github.io/hugo-theme-epignosis/date-nav-test-01/</link>
+      <pubDate>Sun, 10 May 2026 09:00:00 +0800</pubDate>
+      <guid>https://mksinicus.github.io/hugo-theme-epignosis/date-nav-test-01/</guid>
+      <description>&lt;p&gt;用于观察 Date 浮栏在五月条目的定位效果。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Date 浮栏测试：前年冬夜</title>
+      <link>https://mksinicus.github.io/hugo-theme-epignosis/date-nav-test-09/</link>
+      <pubDate>Mon, 08 Dec 2025 21:00:00 +0800</pubDate>
+      <guid>https://mksinicus.github.io/hugo-theme-epignosis/date-nav-test-09/</guid>
+      <description>&lt;p&gt;跨年条目，用于观察按年份折叠的 Date 浮栏。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Date 浮栏测试：2025 九月</title>
+      <link>https://mksinicus.github.io/hugo-theme-epignosis/date-nav-test-18/</link>
+      <pubDate>Thu, 18 Sep 2025 09:00:00 +0800</pubDate>
+      <guid>https://mksinicus.github.io/hugo-theme-epignosis/date-nav-test-18/</guid>
+      <description>&lt;p&gt;2025 年九月的测试条目。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Date 浮栏测试：去年夏末</title>
+      <link>https://mksinicus.github.io/hugo-theme-epignosis/date-nav-test-10/</link>
+      <pubDate>Tue, 19 Aug 2025 14:30:00 +0800</pubDate>
+      <guid>https://mksinicus.github.io/hugo-theme-epignosis/date-nav-test-10/</guid>
+      <description>&lt;p&gt;同属 2025 年的另一条，观察年份下拉里的月份列表。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Date 浮栏测试：2025 七月</title>
+      <link>https://mksinicus.github.io/hugo-theme-epignosis/date-nav-test-17/</link>
+      <pubDate>Thu, 24 Jul 2025 19:00:00 +0800</pubDate>
+      <guid>https://mksinicus.github.io/hugo-theme-epignosis/date-nav-test-17/</guid>
+      <description>&lt;p&gt;2025 年七月的测试条目。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Date 浮栏测试：2025 六月</title>
+      <link>https://mksinicus.github.io/hugo-theme-epignosis/date-nav-test-16/</link>
+      <pubDate>Mon, 09 Jun 2025 13:00:00 +0800</pubDate>
+      <guid>https://mksinicus.github.io/hugo-theme-epignosis/date-nav-test-16/</guid>
+      <description>&lt;p&gt;2025 年六月的测试条目。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Date 浮栏测试：2025 五月</title>
+      <link>https://mksinicus.github.io/hugo-theme-epignosis/date-nav-test-15/</link>
+      <pubDate>Fri, 16 May 2025 16:20:00 +0800</pubDate>
+      <guid>https://mksinicus.github.io/hugo-theme-epignosis/date-nav-test-15/</guid>
+      <description>&lt;p&gt;2025 年五月的测试条目。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Date 浮栏测试：2025 四月</title>
+      <link>https://mksinicus.github.io/hugo-theme-epignosis/date-nav-test-14/</link>
+      <pubDate>Tue, 22 Apr 2025 09:30:00 +0800</pubDate>
+      <guid>https://mksinicus.github.io/hugo-theme-epignosis/date-nav-test-14/</guid>
+      <description>&lt;p&gt;2025 年四月的测试条目。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Date 浮栏测试：2025 三月</title>
+      <link>https://mksinicus.github.io/hugo-theme-epignosis/date-nav-test-13/</link>
+      <pubDate>Tue, 11 Mar 2025 14:00:00 +0800</pubDate>
+      <guid>https://mksinicus.github.io/hugo-theme-epignosis/date-nav-test-13/</guid>
+      <description>&lt;p&gt;2025 年三月的测试条目。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Date 浮栏测试：2025 二月</title>
+      <link>https://mksinicus.github.io/hugo-theme-epignosis/date-nav-test-12/</link>
+      <pubDate>Thu, 20 Feb 2025 11:00:00 +0800</pubDate>
+      <guid>https://mksinicus.github.io/hugo-theme-epignosis/date-nav-test-12/</guid>
+      <description>&lt;p&gt;2025 年二月的测试条目。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Date 浮栏测试：2025 一月</title>
+      <link>https://mksinicus.github.io/hugo-theme-epignosis/date-nav-test-11/</link>
+      <pubDate>Wed, 15 Jan 2025 10:00:00 +0800</pubDate>
+      <guid>https://mksinicus.github.io/hugo-theme-epignosis/date-nav-test-11/</guid>
+      <description>&lt;p&gt;2025 年一月的测试条目。&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

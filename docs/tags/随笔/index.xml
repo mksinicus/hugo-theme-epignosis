@@ -15,5 +15,54 @@
       <guid>https://mksinicus.github.io/hugo-theme-epignosis/slow-and-steady/</guid>
       <description>&lt;h2 id=&#34;快与慢&#34;&gt;快与慢&lt;/h2&gt;&#xA;&lt;p&gt;把事情做完和把事情做好，往往不是同一条路径。快的做法先给出一个能运行的版本，慢的做法先把边界想清楚，再决定改哪里、不改哪里。前者适合试探，后者适合收尾。&lt;/p&gt;&#xA;&lt;h2 id=&#34;边界感&#34;&gt;边界感&lt;/h2&gt;&#xA;&lt;p&gt;慢并不等于拖延。它指的是动手之前先确认范围：要改哪些文件、会影响哪些页面、失败了怎么退回。范围清楚了，执行反而可以很快。&lt;/p&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;真正的效率，来自少做不需要做的事。&lt;/p&gt;&#xA;&lt;/blockquote&gt;&#xA;&lt;h2 id=&#34;复核&#34;&gt;复核&lt;/h2&gt;&#xA;&lt;p&gt;改动完成后，用产物核对，而不是凭过程推断。构建成功不等于功能成功，命令退出码为零也不等于结果正确。把复核当成流程的一部分，而不是额外负担。&lt;/p&gt;</description>
     </item>
+    <item>
+      <title>Date 浮栏测试：十月思考</title>
+      <link>https://mksinicus.github.io/hugo-theme-epignosis/date-nav-test-06/</link>
+      <pubDate>Sat, 03 Oct 2026 20:00:00 +0800</pubDate>
+      <guid>https://mksinicus.github.io/hugo-theme-epignosis/date-nav-test-06/</guid>
+      <description>&lt;p&gt;十月条目，观察跨月跳转。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Date 浮栏测试：五月随笔二</title>
+      <link>https://mksinicus.github.io/hugo-theme-epignosis/date-nav-test-02/</link>
+      <pubDate>Thu, 28 May 2026 18:30:00 +0800</pubDate>
+      <guid>https://mksinicus.github.io/hugo-theme-epignosis/date-nav-test-02/</guid>
+      <description>&lt;p&gt;五月第二条，用于观察同月多条时锚点落在月内最后一条。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Date 浮栏测试：五月随笔一</title>
+      <link>https://mksinicus.github.io/hugo-theme-epignosis/date-nav-test-01/</link>
+      <pubDate>Sun, 10 May 2026 09:00:00 +0800</pubDate>
+      <guid>https://mksinicus.github.io/hugo-theme-epignosis/date-nav-test-01/</guid>
+      <description>&lt;p&gt;用于观察 Date 浮栏在五月条目的定位效果。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Date 浮栏测试：前年冬夜</title>
+      <link>https://mksinicus.github.io/hugo-theme-epignosis/date-nav-test-09/</link>
+      <pubDate>Mon, 08 Dec 2025 21:00:00 +0800</pubDate>
+      <guid>https://mksinicus.github.io/hugo-theme-epignosis/date-nav-test-09/</guid>
+      <description>&lt;p&gt;跨年条目，用于观察按年份折叠的 Date 浮栏。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Date 浮栏测试：2025 七月</title>
+      <link>https://mksinicus.github.io/hugo-theme-epignosis/date-nav-test-17/</link>
+      <pubDate>Thu, 24 Jul 2025 19:00:00 +0800</pubDate>
+      <guid>https://mksinicus.github.io/hugo-theme-epignosis/date-nav-test-17/</guid>
+      <description>&lt;p&gt;2025 年七月的测试条目。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Date 浮栏测试：2025 四月</title>
+      <link>https://mksinicus.github.io/hugo-theme-epignosis/date-nav-test-14/</link>
+      <pubDate>Tue, 22 Apr 2025 09:30:00 +0800</pubDate>
+      <guid>https://mksinicus.github.io/hugo-theme-epignosis/date-nav-test-14/</guid>
+      <description>&lt;p&gt;2025 年四月的测试条目。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Date 浮栏测试：2025 一月</title>
+      <link>https://mksinicus.github.io/hugo-theme-epignosis/date-nav-test-11/</link>
+      <pubDate>Wed, 15 Jan 2025 10:00:00 +0800</pubDate>
+      <guid>https://mksinicus.github.io/hugo-theme-epignosis/date-nav-test-11/</guid>
+      <description>&lt;p&gt;2025 年一月的测试条目。&lt;/p&gt;</description>
+    </item>
   </channel>
 </rss>

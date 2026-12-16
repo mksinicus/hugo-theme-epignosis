@@ -24,6 +24,8 @@ buildFuture = true
 [markup]
   [markup.highlight]
     style = "solarized-light"
+  [markup.goldmark.renderer]
+    unsafe = true
   [markup.goldmark.extensions.cjk]
     enable = true
     eastAsianLineBreaks = true

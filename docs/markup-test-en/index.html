@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Markup Display Test (English) · Epignosis</title>
+<meta name="description" content="知识库 — nous (心灵) · physis (自然) · techne (技艺)">
+
+<link rel="stylesheet" href="/hugo-theme-epignosis/css/main.css">
+
+<link href="/hugo-theme-epignosis/pagefind/pagefind-component-ui.css" rel="stylesheet">
+<script src="/hugo-theme-epignosis/pagefind/pagefind-component-ui.js"></script>
+<pagefind-config bundle-path="/hugo-theme-epignosis/pagefind/"></pagefind-config>
+
+<link rel="alternate" type="application/rss+xml" href="https://mksinicus.github.io/hugo-theme-epignosis/index.xml" title="Epignosis">
+
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="site-header" lang="zh-cn">
+  <div class="header-inner">
+    <a href="/hugo-theme-epignosis/" class="site-title">Epignosis</a>
+    <nav class="site-nav">
+      <a href="/hugo-theme-epignosis/category/nous/" class="nav-link">Nous</a>
+      <a href="/hugo-theme-epignosis/category/physis/" class="nav-link">Physis</a>
+      <a href="/hugo-theme-epignosis/category/techne/" class="nav-link">Techne</a>
+      <a href="/hugo-theme-epignosis/tags/" class="nav-link">Tags</a>
+      <a href="/hugo-theme-epignosis/pages/" class="nav-link">Archive</a>
+      <a href="/hugo-theme-epignosis/about/" class="nav-link">About</a>
+    </nav>
+    <nav class="site-nav site-nav--end">
+      <a href="/hugo-theme-epignosis/search/" class="nav-link">Search</a>
+      <a href="/hugo-theme-epignosis/index.xml" class="nav-link" title="RSS 订阅">RSS</a>
+    </nav>
+  </div>
+</header>
+
+    <main class="site-main">
+      
+<article class="page" data-pagefind-body>
+  <header class="page-header">
+    <h1>Markup Display Test (English)</h1>
+    <div class="entry-author" data-pagefind-ignore>
+      
+      
+      <span class="author-name">Test Author</span>
+      
+      
+      <time class="entry-date" datetime="2026-12-17T01:35:00&#43;08:00">2026-12-17</time>
+    </div>
+    <div class="entry-meta" data-pagefind-ignore>
+      
+      <a href="/hugo-theme-epignosis/category/techne/" class="entry-category cat-techne">
+        techne
+      </a>
+      
+      
+      <span class="entry-tags">
+        
+        <a href="/hugo-theme-epignosis/tags/%E6%B5%8B%E8%AF%95/" class="entry-tag">#测试</a>
+        
+      </span>
+      
+    </div>
+    
+  </header>
+
+  
+  <div class="content-area">
+    <aside class="toc" data-pagefind-ignore>
+      <nav id="TableOfContents">
+  <ul>
+    <li><a href="#heading-levels">Heading Levels</a>
+      <ul>
+        <li><a href="#third-level-heading">Third-level heading</a></li>
+      </ul>
+    </li>
+    <li><a href="#paragraphs-and-line-breaks">Paragraphs and Line Breaks</a></li>
+    <li><a href="#inline-emphasis">Inline Emphasis</a></li>
+    <li><a href="#lists">Lists</a></li>
+    <li><a href="#blockquotes">Blockquotes</a></li>
+    <li><a href="#tables">Tables</a></li>
+    <li><a href="#code-blocks">Code Blocks</a></li>
+    <li><a href="#horizontal-rule">Horizontal Rule</a></li>
+    <li><a href="#footnotes">Footnotes</a></li>
+    <li><a href="#callout-cards">Callout Cards</a></li>
+    <li><a href="#collapsible-and-hidden">Collapsible and Hidden</a></li>
+    <li><a href="#layout-shortcodes">Layout Shortcodes</a></li>
+  </ul>
+</nav>
+    </aside>
+    <div class="article-body">
+      <p>This page checks how the theme renders common markup. The title is the page <code>&lt;h1&gt;</code>; the body starts at <code>&lt;h2&gt;</code>.</p>
+<h2 id="heading-levels">Heading Levels</h2>
+<h3 id="third-level-heading">Third-level heading</h3>
+<h4 id="fourth-level-heading">Fourth-level heading</h4>
+<h5 id="fifth-level-heading">Fifth-level heading</h5>
+<h6 id="sixth-level-heading">Sixth-level heading</h6>
+<h2 id="paragraphs-and-line-breaks">Paragraphs and Line Breaks</h2>
+<p>A normal paragraph. First sentence. Second sentence. Chinese punctuation: “double quotes”, ‘single quotes’, ——em dash, ……ellipsis.</p>
+<p>English punctuation: &ldquo;double quotes&rdquo;, &lsquo;single quotes&rsquo;, em-dash &mdash; and en-dash &ndash;, ellipsis &hellip;</p>
+<p>This line ends with two spaces,<br>
+so this is a hard line break.</p>
+<p>This is an ordinary soft line break,
+which should join into one paragraph.</p>
+<h2 id="inline-emphasis">Inline Emphasis</h2>
+<ul>
+<li>Italic: <em>emphasis</em></li>
+<li>Bold: <strong>strong</strong></li>
+<li>Bold italic: <em><strong>strong emphasis</strong></em></li>
+<li>Strikethrough: <del>strikethrough</del></li>
+<li>Inline code: <code>inline code</code></li>
+<li>Small caps: <span class="sc">Small Caps</span>, next to normal text</li>
+<li>Sub/superscript syntax: not enabled in Goldmark; the single tilde in <code>H~2~O</code> is treated as strikethrough, and <code>x^2^</code> is rendered literally</li>
+<li>External link: <a href="https://example.com">Example</a></li>
+<li>Internal link: <a href="/about/">About</a></li>
+<li>Autolink: <a href="https://example.com">https://example.com</a></li>
+</ul>
+<h2 id="lists">Lists</h2>
+<p>Unordered list:</p>
+<ul>
+<li>First item</li>
+<li>Second item
+<ul>
+<li>Nested item A</li>
+<li>Nested item B
+<ul>
+<li>Third-level nest</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>Third item</li>
+</ul>
+<p>Ordered list:</p>
+<ol>
+<li>Step one</li>
+<li>Step two
+<ol>
+<li>Substep one</li>
+<li>Substep two</li>
+</ol>
+</li>
+<li>Step three</li>
+</ol>
+<p>Task list:</p>
+<ul>
+<li><input disabled="" type="checkbox"> An unfinished item</li>
+<li><input checked="" disabled="" type="checkbox"> A finished item</li>
+<li><input disabled="" type="checkbox"> Another unfinished item</li>
+</ul>
+<p>Definition list:</p>
+<dl>
+<dt>Term one</dt>
+<dd>Definition of term one.</dd>
+<dt>Term two</dt>
+<dd>First definition of term two.</dd>
+<dd>Second definition of term two.</dd>
+</dl>
+<h2 id="blockquotes">Blockquotes</h2>
+<blockquote>
+<p>This is a blockquote.</p>
+<p>The second paragraph inside the quote, with <strong>bold</strong> and <em>italic</em>.</p>
+<blockquote>
+<p>A nested blockquote.</p>
+</blockquote>
+<p>Back to the outer quote.</p>
+</blockquote>
+<h2 id="tables">Tables</h2>
+<table>
+  <thead>
+      <tr>
+          <th style="text-align: left">Left-aligned</th>
+          <th style="text-align: center">Centered</th>
+          <th style="text-align: right">Right-aligned</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td style="text-align: left">Content A</td>
+          <td style="text-align: center">Content B</td>
+          <td style="text-align: right">Content C</td>
+      </tr>
+      <tr>
+          <td style="text-align: left">A longer cell</td>
+          <td style="text-align: center">middle</td>
+          <td style="text-align: right">123</td>
+      </tr>
+      <tr>
+          <td style="text-align: left"><code>code</code></td>
+          <td style="text-align: center"><strong>bold</strong></td>
+          <td style="text-align: right"><a href="/about/">link</a></td>
+      </tr>
+  </tbody>
+</table>
+<h2 id="code-blocks">Code Blocks</h2>
+<p>Inline code and a code block: <code>const x = 1</code></p>
+<div class="highlight"><pre tabindex="0" style="color:#586e75;background-color:#eee8d5;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-js" data-lang="js"><span style="display:flex;"><span><span style="color:#859900">function</span> <span style="color:#268bd2">greet</span>(<span style="color:#268bd2">name</span>) {
+</span></span><span style="display:flex;"><span>  <span style="color:#859900">return</span> <span style="color:#2aa198">`hello, </span><span style="color:#2aa198">${</span><span style="color:#268bd2">name</span><span style="color:#2aa198">}</span><span style="color:#2aa198">`</span>;
+</span></span><span style="display:flex;"><span>}
+</span></span></code></pre></div><pre tabindex="0"><code>Code block without a language label
+second line
+</code></pre><h2 id="horizontal-rule">Horizontal Rule</h2>
+<p>Above the rule.</p>
+<hr>
+<p>Below the rule.</p>
+<h2 id="footnotes">Footnotes</h2>
+<p>Here is a footnote reference<sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup> and a second one<sup id="fnref:2"><a href="#fn:2" class="footnote-ref" role="doc-noteref">2</a></sup>.</p>
+<h2 id="callout-cards">Callout Cards</h2>
+<div class="note">
+Blue note card containing <strong>markdown</strong>.
+</div>
+
+<div class="alert">
+Yellow alert card.
+</div>
+
+<div class="warning">
+Red warning card.
+</div>
+
+<div class="example">
+Grey example card.
+</div>
+
+<h2 id="collapsible-and-hidden">Collapsible and Hidden</h2>
+<details class="spoiler">
+<summary>Click to expand</summary>
+<div class="spoiler-content">
+Content inside the spoiler, with <em>italic</em> and <code>code</code>.
+</div>
+</details>
+
+<p>Inline hidden text: <span class="redacted">secret content</span>, revealed on hover.</p>
+<h2 id="layout-shortcodes">Layout Shortcodes</h2>
+<div class="centered">
+A centered line of text.
+</div>
+<div class="flexrow twocol">
+<div>Left column: <strong>the first column</strong>.</div>
+<div>Right column: <em>the second column</em>.</div>
+
+</div>
+<div class="flexrow">
+<div>Flex item one</div>
+<div>Flex item two</div>
+<div>Flex item three</div>
+
+</div>
+<blockquote>
+<p>Learning without thought is labor lost; thought without learning is perilous.</p>
+<div class="attribution">
+<p>The Analects, Book II</p>
+</div>
+
+</blockquote>
+<div class="margin-note">A longer margin note: when the window is wide enough it floats in the right margin, and when it is too narrow it returns to the text flow while keeping a slightly smaller font size.</div>
+<div class="footnotes" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn:1">
+<p>Content of the first footnote.&#160;<a href="#fnref:1" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+<li id="fn:2">
+<p>Content of the second footnote.&#160;<a href="#fnref:2" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+</ol>
+</div>
+
+      
+    </div>
+  </div>
+  
+</article>
+
+    </main>
+    <footer class="site-footer" lang="zh-cn">
+  <p>Epignosis · 知识库</p>
+</footer>
+
+  </div>
+  
+  
+  <script src="/hugo-theme-epignosis/js/code-blocks.min.25b5259feee759427d7a1b45f8470ee914ac7cbd9afe36782f30e5fdbaed61c8.js" defer></script>
+  
+  
+  
+  <script src="/hugo-theme-epignosis/js/date-nav.min.62c102a8a24142d110589804852f88d9024221c6c3d07aac66c825e1b2072740.js" defer></script>
+  
+  
+  
+  <script src="/hugo-theme-epignosis/js/toc-nav.min.4ef9e5bdf66e6a8c56fc33643d79472666ec1ff21d4f00d13c2387803be84fcc.js" defer></script>
+  
+  
+  
+  <script src="/hugo-theme-epignosis/js/tags.min.06133892ba268b7ddec14fa1922cc8cacc65cc4b4c7f4d319bc7766b1f25234b.js" defer></script>
+  
+  
+  
+  <script src="/hugo-theme-epignosis/js/cjk-emphasis.min.5a40940c1bda9e2d8bdc96f447365f18f086df27ad5d133ae8f128be8705e763.js" defer></script>
+  
+</body>
+</html>

@@ -2,20 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://mksinicus.github.io/hugo-theme-epignosis/category/</loc>
-    <lastmod>2026-12-13T20:00:00+08:00</lastmod>
-  </url><url>
     <loc>https://mksinicus.github.io/hugo-theme-epignosis/</loc>
-    <lastmod>2026-12-13T20:00:00+08:00</lastmod>
+    <lastmod>2026-12-17T01:05:00+08:00</lastmod>
+  </url><url>
+    <loc>https://mksinicus.github.io/hugo-theme-epignosis/markup-test-en/</loc>
   </url><url>
     <loc>https://mksinicus.github.io/hugo-theme-epignosis/tags/</loc>
-    <lastmod>2026-12-13T20:00:00+08:00</lastmod>
+    <lastmod>2026-12-17T01:05:00+08:00</lastmod>
   </url><url>
     <loc>https://mksinicus.github.io/hugo-theme-epignosis/category/techne/</loc>
-    <lastmod>2026-12-13T20:00:00+08:00</lastmod>
+    <lastmod>2026-12-17T01:05:00+08:00</lastmod>
   </url><url>
     <loc>https://mksinicus.github.io/hugo-theme-epignosis/tags/%E6%B5%8B%E8%AF%95/</loc>
-    <lastmod>2026-12-13T20:00:00+08:00</lastmod>
+    <lastmod>2026-12-17T01:05:00+08:00</lastmod>
+  </url><url>
+    <loc>https://mksinicus.github.io/hugo-theme-epignosis/markup-test/</loc>
+    <lastmod>2026-12-17T01:05:00+08:00</lastmod>
   </url><url>
     <loc>https://mksinicus.github.io/hugo-theme-epignosis/code-block-test/</loc>
   </url><url>
@@ -53,8 +55,48 @@
   </url><url>
     <loc>https://mksinicus.github.io/hugo-theme-epignosis/about/</loc>
   </url><url>
+    <loc>https://mksinicus.github.io/hugo-theme-epignosis/date-nav-test-08/</loc>
+  </url><url>
+    <loc>https://mksinicus.github.io/hugo-theme-epignosis/tags/%E5%B7%A5%E5%85%B7/</loc>
+  </url><url>
     <loc>https://mksinicus.github.io/hugo-theme-epignosis/lastmod-display-test/</loc>
     <lastmod>2026-12-13T20:00:00+08:00</lastmod>
+  </url><url>
+    <loc>https://mksinicus.github.io/hugo-theme-epignosis/date-nav-test-07/</loc>
+  </url><url>
+    <loc>https://mksinicus.github.io/hugo-theme-epignosis/tags/%E8%87%AA%E7%84%B6/</loc>
+  </url><url>
+    <loc>https://mksinicus.github.io/hugo-theme-epignosis/date-nav-test-06/</loc>
+  </url><url>
+    <loc>https://mksinicus.github.io/hugo-theme-epignosis/date-nav-test-05/</loc>
+  </url><url>
+    <loc>https://mksinicus.github.io/hugo-theme-epignosis/date-nav-test-04/</loc>
+  </url><url>
+    <loc>https://mksinicus.github.io/hugo-theme-epignosis/date-nav-test-03/</loc>
+  </url><url>
+    <loc>https://mksinicus.github.io/hugo-theme-epignosis/date-nav-test-02/</loc>
+  </url><url>
+    <loc>https://mksinicus.github.io/hugo-theme-epignosis/date-nav-test-01/</loc>
+  </url><url>
+    <loc>https://mksinicus.github.io/hugo-theme-epignosis/date-nav-test-09/</loc>
+  </url><url>
+    <loc>https://mksinicus.github.io/hugo-theme-epignosis/date-nav-test-18/</loc>
+  </url><url>
+    <loc>https://mksinicus.github.io/hugo-theme-epignosis/date-nav-test-10/</loc>
+  </url><url>
+    <loc>https://mksinicus.github.io/hugo-theme-epignosis/date-nav-test-17/</loc>
+  </url><url>
+    <loc>https://mksinicus.github.io/hugo-theme-epignosis/date-nav-test-16/</loc>
+  </url><url>
+    <loc>https://mksinicus.github.io/hugo-theme-epignosis/date-nav-test-15/</loc>
+  </url><url>
+    <loc>https://mksinicus.github.io/hugo-theme-epignosis/date-nav-test-14/</loc>
+  </url><url>
+    <loc>https://mksinicus.github.io/hugo-theme-epignosis/date-nav-test-13/</loc>
+  </url><url>
+    <loc>https://mksinicus.github.io/hugo-theme-epignosis/date-nav-test-12/</loc>
+  </url><url>
+    <loc>https://mksinicus.github.io/hugo-theme-epignosis/date-nav-test-11/</loc>
   </url><url>
     <loc>https://mksinicus.github.io/hugo-theme-epignosis/search/</loc>
   </url><url>

@@ -17,7 +17,7 @@
 </head>
 <body>
   <div class="site-wrapper">
-    <header class="site-header">
+    <header class="site-header" lang="zh-cn">
   <div class="header-inner">
     <a href="/hugo-theme-epignosis/" class="site-title">Epignosis</a>
     <nav class="site-nav">
@@ -94,9 +94,9 @@
 <h2 id="分页的取舍">分页的取舍</h2>
 <p>搜索结果多时，一次性渲染全部条目会拖慢页面。按页切片、只渲染当前页，可以把 DOM 规模控制在一个稳定的范围。页码状态放在 URL 查询参数里，刷新和分享都能保留位置，这是 <a href="/hugo-theme-epignosis/hugo-theme-development-workflow/" class="bilink">主题开发流程</a> 里也会用到的同一种思路。</p>
 <div class="note">
-<strong>注意</strong><br>
 索引缺失时，搜索页应给出明确提示，而不是一直停在加载状态。开发服务器不会生成 Pagefind 索引，必须使用完整构建。
 </div>
+
 <h2 id="结果摘要">结果摘要</h2>
 <p>Pagefind 返回的 <code>excerpt</code> 已经包含命中词高亮标记，直接插入结果列表即可。标题、地址和摘要三项就够用了，额外的元数据可以在页面头部用 <code>data-pagefind-meta</code> 补充。</p>
 
@@ -110,7 +110,7 @@
 </article>
 
     </main>
-    <footer class="site-footer">
+    <footer class="site-footer" lang="zh-cn">
   <p>Epignosis · 知识库</p>
 </footer>
 
@@ -126,6 +126,14 @@
   
   
   <script src="/hugo-theme-epignosis/js/toc-nav.min.4ef9e5bdf66e6a8c56fc33643d79472666ec1ff21d4f00d13c2387803be84fcc.js" defer></script>
+  
+  
+  
+  <script src="/hugo-theme-epignosis/js/tags.min.06133892ba268b7ddec14fa1922cc8cacc65cc4b4c7f4d319bc7766b1f25234b.js" defer></script>
+  
+  
+  
+  <script src="/hugo-theme-epignosis/js/cjk-emphasis.min.5a40940c1bda9e2d8bdc96f447365f18f086df27ad5d133ae8f128be8705e763.js" defer></script>
   
 </body>
 </html>

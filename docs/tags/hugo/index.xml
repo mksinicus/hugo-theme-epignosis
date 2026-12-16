@@ -13,7 +13,7 @@
       <link>https://mksinicus.github.io/hugo-theme-epignosis/hugo-theme-development-workflow/</link>
       <pubDate>Sun, 13 Dec 2026 14:00:00 +0800</pubDate>
       <guid>https://mksinicus.github.io/hugo-theme-epignosis/hugo-theme-development-workflow/</guid>
-      <description>&lt;h2 id=&#34;隔离开发&#34;&gt;隔离开发&lt;/h2&gt;&#xA;&lt;p&gt;主题的日常改动放在独立的测试站里进行。测试站通过 &lt;code&gt;themes/&lt;/code&gt; 下的 git 检出引用主题仓库，站点自己的内容只用于覆盖各种页面形态：列表、分类、标签、文章、归档和搜索页。&lt;/p&gt;&#xA;&lt;h2 id=&#34;发布路径&#34;&gt;发布路径&lt;/h2&gt;&#xA;&lt;p&gt;改动稳定之后，先在主题仓库提交并推送，再到生产站点执行一次拉取。生产站点只跟随远端提交，不在本地直接修改主题文件。这样两边的差异只来自提交历史，排查问题时不会出现“本地改过但没记录”的情况。&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#586e75;background-color:#eee8d5;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-text&#34; data-lang=&#34;text&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;test site (edit) → commit → push → production site (git pull)&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h2 id=&#34;例外情况&#34;&gt;例外情况&lt;/h2&gt;&#xA;&lt;p&gt;远端不可用时才考虑手工同步，并且同步的应当是同一份提交内容，而不是在生产目录里临时改样式。手工副本只作为过渡，网络恢复后仍以远端提交为准。&lt;/p&gt;&#xA;&lt;h2 id=&#34;验证&#34;&gt;验证&lt;/h2&gt;&#xA;&lt;p&gt;主题改动要在测试站里完整构建一次，确认页面与搜索索引都正常，再推送。这与 &lt;a href=&#34;https://mksinicus.github.io/hugo-theme-epignosis/static-search-with-pagefind/&#34; class=&#34;bilink&#34;&gt;纯前端搜索页&lt;/a&gt; 的验证方式一致：构建产物才是判据。&lt;/p&gt;&#xA;&lt;div class=&#34;warning&#34;&gt;&#xA;&lt;strong&gt;不要在生产站改主题&lt;/strong&gt;&lt;br&gt;&#xA;生产站点的主题目录是只读的部署副本。任何样式或模板调整都应回到测试站完成。&#xA;&lt;/div&gt;</description>
+      <description>&lt;h2 id=&#34;隔离开发&#34;&gt;隔离开发&lt;/h2&gt;&#xA;&lt;p&gt;主题的日常改动放在独立的测试站里进行。测试站通过 &lt;code&gt;themes/&lt;/code&gt; 下的 git 检出引用主题仓库，站点自己的内容只用于覆盖各种页面形态：列表、分类、标签、文章、归档和搜索页。&lt;/p&gt;&#xA;&lt;h2 id=&#34;发布路径&#34;&gt;发布路径&lt;/h2&gt;&#xA;&lt;p&gt;改动稳定之后，先在主题仓库提交并推送，再到生产站点执行一次拉取。生产站点只跟随远端提交，不在本地直接修改主题文件。这样两边的差异只来自提交历史，排查问题时不会出现“本地改过但没记录”的情况。&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#586e75;background-color:#eee8d5;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-text&#34; data-lang=&#34;text&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;test site (edit) → commit → push → production site (git pull)&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h2 id=&#34;例外情况&#34;&gt;例外情况&lt;/h2&gt;&#xA;&lt;p&gt;远端不可用时才考虑手工同步，并且同步的应当是同一份提交内容，而不是在生产目录里临时改样式。手工副本只作为过渡，网络恢复后仍以远端提交为准。&lt;/p&gt;&#xA;&lt;h2 id=&#34;验证&#34;&gt;验证&lt;/h2&gt;&#xA;&lt;p&gt;主题改动要在测试站里完整构建一次，确认页面与搜索索引都正常，再推送。这与 &lt;a href=&#34;https://mksinicus.github.io/hugo-theme-epignosis/static-search-with-pagefind/&#34; class=&#34;bilink&#34;&gt;纯前端搜索页&lt;/a&gt; 的验证方式一致：构建产物才是判据。&lt;/p&gt;&#xA;&lt;div class=&#34;warning&#34;&gt;&#xA;生产站点的主题目录是只读的部署副本。任何样式或模板调整都应回到测试站完成。&#xA;&lt;/div&gt;</description>
     </item>
     <item>
       <title>静态站点的一些取舍</title>
@@ -21,6 +21,20 @@
       <pubDate>Sun, 13 Dec 2026 13:00:00 +0800</pubDate>
       <guid>https://mksinicus.github.io/hugo-theme-epignosis/static-site-tradeoffs/</guid>
       <description>&lt;h2 id=&#34;构建期与请求期&#34;&gt;构建期与请求期&lt;/h2&gt;&#xA;&lt;p&gt;静态站点把大部分计算挪到构建期：模板渲染、语法高亮、索引生成都在发布前完成。请求期只剩文件传输，因此响应稳定，也容易缓存。代价是内容更新必须重新构建，搜索索引也要跟着重跑。&lt;/p&gt;&#xA;&lt;h2 id=&#34;索引体积&#34;&gt;索引体积&lt;/h2&gt;&#xA;&lt;p&gt;索引不是越小越好。按块切分会增加文件数量，但每次查询只需加载命中的片段，首屏开销反而更低。对于以长文为主的知识库，这种交换通常是值得的。&lt;/p&gt;&#xA;&lt;h2 id=&#34;缓存边界&#34;&gt;缓存边界&lt;/h2&gt;&#xA;&lt;p&gt;静态文件的缓存策略简单，指纹化的资源可以长期缓存，HTML 则适合较短的缓存时间。搜索索引属于构建产物，更新后文件名变化不大，部署时要注意避免浏览器继续使用旧索引。&lt;/p&gt;&#xA;&lt;h2 id=&#34;结论&#34;&gt;结论&lt;/h2&gt;&#xA;&lt;p&gt;静态站点适合更新频率可控、以阅读为主的内容。需要频繁交互或实时数据时，仍然要引入后端服务。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Date 浮栏测试：十一月新工具</title>
+      <link>https://mksinicus.github.io/hugo-theme-epignosis/date-nav-test-08/</link>
+      <pubDate>Fri, 20 Nov 2026 13:00:00 +0800</pubDate>
+      <guid>https://mksinicus.github.io/hugo-theme-epignosis/date-nav-test-08/</guid>
+      <description>&lt;p&gt;十一月条目，与已有的十一月条目一起检验浮栏。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Date 浮栏测试：八月技术笔记</title>
+      <link>https://mksinicus.github.io/hugo-theme-epignosis/date-nav-test-03/</link>
+      <pubDate>Thu, 06 Aug 2026 11:20:00 +0800</pubDate>
+      <guid>https://mksinicus.github.io/hugo-theme-epignosis/date-nav-test-03/</guid>
+      <description>&lt;p&gt;用于观察八月条目与标签页里的 Date 浮栏。&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
