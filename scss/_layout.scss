@@ -182,6 +182,11 @@
     &:hover {
       color: var(--color-accent);
     }
+
+    &.active {
+      color: var(--color-accent);
+      font-weight: 700;
+    }
   }
 
   // TOC heading
@@ -198,6 +203,55 @@
 
 .toc.date-toc::before {
   content: "Date";
+}
+
+.toc .date-year-label {
+  appearance: none;
+  background: none;
+  border: 0;
+  padding: 0;
+  width: 100%;
+  font: inherit;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 0.4em;
+
+  &::before {
+    content: "▶";
+    color: var(--color-accent);
+    font-size: 0.55em;
+    transition: transform var(--transition-base);
+  }
+}
+
+.toc .date-year.open > .date-year-label::before {
+  transform: rotate(90deg);
+}
+
+.toc .date-year.active > .date-year-label {
+  color: var(--color-accent);
+}
+
+.toc .date-year-body {
+  display: grid;
+  grid-template-rows: 0fr;
+}
+
+.toc.ready .date-year-body {
+  transition: grid-template-rows var(--transition-base);
+}
+
+.toc .date-year.open .date-year-body {
+  grid-template-rows: 1fr;
+}
+
+.toc .date-year-body > ul {
+  overflow: hidden;
+  min-height: 0;
 }
 
 // ============================================================

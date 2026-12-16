@@ -15,5 +15,13 @@
   {{ with $codejs }}
   <script src="{{ (. | minify | fingerprint).RelPermalink }}" defer></script>
   {{ end }}
+  {{ $datejs := resources.Get "js/date-nav.js" }}
+  {{ with $datejs }}
+  <script src="{{ (. | minify | fingerprint).RelPermalink }}" defer></script>
+  {{ end }}
+  {{ $tocjs := resources.Get "js/toc-nav.js" }}
+  {{ with $tocjs }}
+  <script src="{{ (. | minify | fingerprint).RelPermalink }}" defer></script>
+  {{ end }}
 </body>
 </html>
