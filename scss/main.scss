@@ -73,6 +73,11 @@
 
 .entry-updated {
   color: #999;
+
+  &::before {
+    content: "·";
+    margin: 0 0.25rem;
+  }
 }
 
 .entry-tags {
@@ -199,12 +204,88 @@
 // Tag Cloud
 // ============================================================
 
+// Keep the tag page's outer width identical to the archive page regardless of
+// which tag panel is visible.
+.site-main--list:has(.tag-page) {
+  width: 100%;
+}
+
+@media (min-width: 1120px) {
+  .site-main--list:has(.tag-page) {
+    max-width: calc(var(--aside-width) + 2rem + var(--max-width) + 2 * var(--content-padding));
+  }
+}
+
+.tag-page {
+  row-gap: 0;
+}
+
+.tag-page > .tag-page-content {
+  grid-column: 1 / -1;
+  min-width: 0;
+}
+
+.tag-view-switch {
+  display: inline-flex;
+  border: 1px solid var(--color-border-light);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.tag-view-btn {
+  appearance: none;
+  border: 0;
+  background: none;
+  padding: 0.45em 1.1em;
+  font-family: inherit;
+  font-size: 1.05em;
+  color: #666;
+  cursor: pointer;
+  transition: background var(--transition-fast), color var(--transition-fast);
+
+  & + & {
+    border-left: 1px solid var(--color-border-light);
+  }
+
+  &:hover {
+    color: var(--color-accent);
+  }
+
+  &.is-active {
+    background: var(--color-accent);
+    color: #fff;
+  }
+}
+
 .tag-cloud {
   display: flex;
   flex-wrap: wrap;
   gap: 0.5em;
   align-items: center;
   padding: 1em 0;
+}
+
+.tag-cloud.is-hidden,
+.tag-list.is-hidden {
+  display: none;
+}
+
+.tag-list {
+  padding: 1em 0;
+  max-width: var(--max-width);
+}
+
+.tag-table {
+  display: table;
+  width: auto;
+  margin-left: 0;
+  margin-right: 0;
+}
+
+@media (min-width: 1120px) {
+  .tag-list {
+    margin-left: calc(var(--aside-width) + 2rem);
+  }
 }
 
 .tag-chip {
@@ -312,9 +393,6 @@ details.spoiler > :not(summary) {
   padding: 0.5em 1em;
 }
 
-details.spoiler > :last-child {
-  padding-bottom: 1em;
-}
 
 // ============================================================
 // 404

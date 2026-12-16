@@ -17,7 +17,7 @@ pagefind-filter-pane {
   --pagefind-ui-border: var(--color-border-light);
   --pagefind-ui-border-radius: var(--radius-md);
   --pagefind-ui-image-border-radius: var(--radius-sm);
-  --pagefind-ui-font: var(--font-body);
+  --pagefind-ui-font: var(--font-sans);
 
   // Hover states
   --pagefind-ui-primary-hover: var(--color-accent-light);
@@ -38,7 +38,7 @@ pagefind-modal-trigger {
     border-radius: var(--radius-md);
     background: var(--color-bg);
     color: var(--color-fg);
-    font-family: var(--font-body);
+    font-family: var(--font-sans);
     font-size: 0.9em;
     transition: all var(--transition-fast);
 

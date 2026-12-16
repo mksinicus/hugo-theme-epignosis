@@ -258,6 +258,12 @@
 // Margin notes (aside floating elements)
 // ============================================================
 
+.margin-note {
+  font-size: 0.9em;
+  line-height: 1.3em;
+  hyphens: auto;
+}
+
 @media (min-width: 1120px) {
   .margin-note {
     float: right;
@@ -265,10 +271,6 @@
     margin-right: -10rem;
     width: var(--margin-note-width);
     padding: 0.2rem 0.1rem;
-    font-size: 0.9em;
-    line-height: 1.3em;
-    hyphens: auto;
-    text-align: justify;
 
     blockquote &,
     .note &,

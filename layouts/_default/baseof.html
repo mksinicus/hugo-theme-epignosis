@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="{{ .Site.Language.Locale | default "zh" }}">
+<html lang="{{ .Params.contentLang | default .Site.Language.Locale | default "zh" }}">
 <head>
   {{ partial "head.html" . }}
 </head>
@@ -21,6 +21,14 @@
   {{ end }}
   {{ $tocjs := resources.Get "js/toc-nav.js" }}
   {{ with $tocjs }}
+  <script src="{{ (. | minify | fingerprint).RelPermalink }}" defer></script>
+  {{ end }}
+  {{ $tagsjs := resources.Get "js/tags.js" }}
+  {{ with $tagsjs }}
+  <script src="{{ (. | minify | fingerprint).RelPermalink }}" defer></script>
+  {{ end }}
+  {{ $cjkemjs := resources.Get "js/cjk-emphasis.js" }}
+  {{ with $cjkemjs }}
   <script src="{{ (. | minify | fingerprint).RelPermalink }}" defer></script>
   {{ end }}
 </body>

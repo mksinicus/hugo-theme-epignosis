@@ -220,7 +220,6 @@ td[colspan] {
 
 blockquote {
   @include card(var(--color-blockquote-bg), var(--color-blockquote-border));
-  font-style: italic;
 
   blockquote {
     margin-top: 0;

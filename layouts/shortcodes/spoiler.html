@@ -1,4 +1,6 @@
 <details class="spoiler">
 <summary>{{ .Get 0 | default "展开" }}</summary>
+<div class="spoiler-content">
 {{ .Inner | markdownify }}
+</div>
 </details>

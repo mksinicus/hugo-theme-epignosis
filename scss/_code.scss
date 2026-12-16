@@ -39,7 +39,7 @@
   justify-content: space-between;
   gap: 1rem;
   padding: 0.3em 1em;
-  font-family: var(--font-body);
+  font-family: var(--font-sans);
   font-size: var(--font-size-small);
   line-height: 1.6;
   color: #777;
@@ -64,7 +64,7 @@
 
 // Decorative dot between the buttons; generated so it is never selected or copied.
 .code-sep {
-  color: #bbb;
+  color: #888;
 
   &::before {
     content: "·";
@@ -76,7 +76,7 @@
   padding: 0;
   border: 0;
   background: none;
-  font-family: var(--font-body);
+  font-family: var(--font-sans);
   font-size: 1em;
   line-height: inherit;
   color: var(--color-link);

@@ -1,16 +1,45 @@
 {{ define "main" }}
 {{ if eq .Kind "taxonomy" }}
-<div class="list-header">
-  <h1 class="list-title">{{ .Title }}</h1>
-</div>
+<div class="content-area tag-page">
+  <div class="article-body">
+    <div class="list-header">
+      <h1 class="list-title">{{ .Title }}</h1>
+      <div class="tag-view-switch" role="group" aria-label="Tag view">
+        <button type="button" class="tag-view-btn is-active" data-tag-view="cloud" aria-pressed="true">Tag Cloud</button>
+        <button type="button" class="tag-view-btn" data-tag-view="list" aria-pressed="false">Tag List</button>
+      </div>
+    </div>
+  </div>
 
-<div class="tag-cloud">
-  {{ range .Data.Terms.Alphabetical }}
-  <a href="{{ .Page.RelPermalink }}" class="tag-chip" style="--tag-count: {{ .Count }};">
-    {{ .Page.Title }}
-    <span class="tag-chip-count">{{ .Count }}</span>
-  </a>
-  {{ end }}
+  <div class="tag-page-content">
+    <div class="tag-cloud" data-tag-view-panel="cloud">
+      {{ range .Data.Terms.Alphabetical }}
+      <a href="{{ .Page.RelPermalink }}" class="tag-chip" style="--tag-count: {{ .Count }};">
+        {{ .Page.Title }}
+        <span class="tag-chip-count">{{ .Count }}</span>
+      </a>
+      {{ end }}
+    </div>
+
+    <div class="tag-list is-hidden" data-tag-view-panel="list">
+      <table class="tag-table">
+        <thead>
+          <tr>
+            <th>Tag</th>
+            <th>Articles</th>
+          </tr>
+        </thead>
+        <tbody>
+          {{ range .Data.Terms.ByCount }}
+          <tr>
+            <td><a href="{{ .Page.RelPermalink }}">{{ .Page.Title }}</a></td>
+            <td>{{ .Count }}</td>
+          </tr>
+          {{ end }}
+        </tbody>
+      </table>
+    </div>
+  </div>
 </div>
 
 {{ else }}

@@ -218,6 +218,10 @@ hugo-theme-epignosis/
 - Colors are CSS custom properties in `:root` (`scss/_colors.scss`) — accent, surfaces, callout colors, max widths and the rest are all overridable there.
 - CJK rules live in `scss/_fonts.scss`: font stacks are scoped with `[lang^="zh"]` / `[lang^="ja"]` attribute selectors so they fire for `zh-cn`/`ja-JP` documents without touching code/math fonts; `span.cem` renders the dot-under emphasis mark (print falls back to `text-emphasis`); `del` in Chinese/Japanese text draws a single rule instead of strikethrough.
 
+## Known issues
+
+- **Nested layout shortcodes produce empty output.** `columns`, `flexrow`, and `flexcent` pass their inner content through `{{ .Inner | markdownify }}`. When the inner content contains another shortcode (e.g. `column`), the already-rendered HTML is discarded under Goldmark's `unsafe: false`, leaving empty containers such as `<div class="flexrow twocol"></div>`. The fix is deferred.
+
 ## License
 
 Public domain under [The Unlicense](https://unlicense.org) (see `UNLICENSE`). Fonts/styles adapted in part from [my-rmd-stylesheets](https://github.com/mksinicus/my-rmd-stylesheets). Proudly made with OpenClaw @ DeepSeek-V4-Pro.

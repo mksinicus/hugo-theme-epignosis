@@ -1,43 +1,128 @@
 // Epignosis — Fonts
-// Adapted from my-rmd-stylesheets
+// Language-aware font stacks. Each explicit lang attribute can redefine the
+// font variables; elements without lang inherit from their nearest ancestor.
 
-// Base font stacks
-$base-sans: "Roboto", "Noto Sans", "DejaVu Sans";
-$cjk-sans: "Sarasa Gothic SC", "Noto Sans CJK SC", "Source Han Sans SC",
-  "Microsoft YaHei", "HeiTi";
-$deva-sans: "Noto Sans Devanagari";
-$arab-sans: "Noto Sans Arabic";
+// Generic / Latin
+$sans-latin: "Inter",
+  system-ui, -apple-system, BlinkMacSystemFont,
+  "Segoe UI Variable Text", "Segoe UI", Roboto,
+  "Helvetica Neue", Arial, "Noto Sans",
+  "Liberation Sans", "DejaVu Sans", sans-serif;
 
-$base-serif: "FreeSerif", "Galatia SIL", "STIX Two Text", Times, "Noto Serif";
-$cjk-serif: "Noto Serif CJK SC", "Source Han Serif SC", "华文中宋", "HanaMinB";
-$deva-serif: "Siddhanta", "Noto Serif Devanagari";
-$arab-serif: "Noto Naskh Arabic";
+$serif-latin: "Gentium", "Gentium Plus",
+  ui-serif, "New York", Georgia, Cambria,
+  "Times New Roman", Times,
+  "Noto Serif", "Liberation Serif", "DejaVu Serif", serif;
 
-$mono-font: "Iosevka", "Sarasa Mono SC", "Noto Sans Mono",
-  "Noto Sans Mono CJK SC", "Consolas", "Microsoft YaHei", monospace;
+$mono-latin: "Iosevka Term Slab", "Iosevka Slab", "Iosevka",
+  ui-monospace, "SF Mono", SFMono-Regular, Menlo,
+  Consolas, "Cascadia Mono",
+  "Liberation Mono", "Noto Sans Mono", "DejaVu Sans Mono", monospace;
+
+// Chinese (shared by all zh variants)
+$sans-zh: "Sarasa Gothic SC",
+  "PingFang SC", "Hiragino Sans GB",
+  "Microsoft YaHei UI", "Microsoft YaHei",
+  "Noto Sans CJK SC", "Noto Sans SC",
+  "Source Han Sans SC", "WenQuanYi Micro Hei", sans-serif;
+
+$serif-zh: "Source Han Serif SC",
+  "Songti SC", STSong,
+  SimSun, NSimSun,
+  "Noto Serif CJK SC", "Noto Serif SC", serif;
+
+$mono-zh: "Sarasa Mono Slab SC", "Sarasa Mono SC",
+  "Noto Sans Mono CJK SC",
+  ui-monospace, "SF Mono", SFMono-Regular, Menlo,
+  Consolas, "Cascadia Mono",
+  "Liberation Mono", "Noto Sans Mono", "DejaVu Sans Mono", monospace;
+
+// Japanese
+$sans-ja: "Sarasa Gothic J",
+  "Hiragino Sans", "Hiragino Kaku Gothic ProN",
+  "Yu Gothic UI", "Yu Gothic", Meiryo,
+  "Noto Sans CJK JP", "Noto Sans JP",
+  "Source Han Sans JP",
+  "Sarasa Gothic SC",
+  "PingFang SC", "Microsoft YaHei",
+  "Noto Sans CJK SC", "Noto Sans SC", "Source Han Sans SC",
+  sans-serif;
+
+$serif-ja: "Source Han Serif JP",
+  "Hiragino Mincho ProN", "Yu Mincho",
+  "Noto Serif CJK JP", "Noto Serif JP",
+  "Source Han Serif SC",
+  "Songti SC", SimSun, "Noto Serif CJK SC", serif;
+
+$mono-ja: "Sarasa Mono Slab J", "Sarasa Mono J",
+  "Noto Sans Mono CJK JP",
+  "Sarasa Mono Slab SC", "Sarasa Mono SC",
+  "Noto Sans Mono CJK SC",
+  ui-monospace, "SF Mono", SFMono-Regular, Menlo,
+  Consolas, "Cascadia Mono",
+  "Liberation Mono", "Noto Sans Mono", "DejaVu Sans Mono", monospace;
+
+// Korean
+$sans-ko: "Sarasa Gothic K",
+  "Apple SD Gothic Neo", "Malgun Gothic",
+  "Noto Sans CJK KR", "Noto Sans KR",
+  "Source Han Sans KR",
+  "Sarasa Gothic SC",
+  "PingFang SC", "Microsoft YaHei",
+  "Noto Sans CJK SC", "Noto Sans SC", "Source Han Sans SC",
+  sans-serif;
+
+$serif-ko: "Source Han Serif KR",
+  AppleMyungjo, Batang,
+  "Noto Serif CJK KR", "Noto Serif KR",
+  "Source Han Serif SC",
+  "Songti SC", SimSun, "Noto Serif CJK SC", serif;
+
+$mono-ko: "Sarasa Mono Slab K", "Sarasa Mono K",
+  "Noto Sans Mono CJK KR",
+  "Sarasa Mono Slab SC", "Sarasa Mono SC",
+  "Noto Sans Mono CJK SC",
+  ui-monospace, "SF Mono", SFMono-Regular, Menlo,
+  Consolas, "Cascadia Mono",
+  "Liberation Mono", "Noto Sans Mono", "DejaVu Sans Mono", monospace;
 
 $math-font: "STIX Two Math", "Fira Math", math, serif;
 
-// Combined font stacks
-$font-sans: $base-sans, $cjk-sans, $deva-sans, $arab-sans, sans-serif;
-$font-serif: $base-serif, $cjk-serif, $deva-serif, $arab-serif, serif;
-$font-mono: $mono-font;
+:root,
+[lang] {
+  --font-sans: #{$sans-latin};
+  --font-serif: #{$serif-latin};
+  --font-mono: #{$mono-latin};
+  --font-math: #{$math-font};
+}
 
-// CJK typography tricks
-$font-tricks: "glyph-correction", "punct";
+[lang^="zh"] {
+  --font-sans: #{$sans-zh};
+  --font-serif: #{$serif-zh};
+  --font-mono: #{$mono-zh};
+}
 
-// Default: use sans-serif for screen
-$font-body: $font-tricks, $font-sans;
+[lang^="ja"] {
+  --font-sans: #{$sans-ja};
+  --font-serif: #{$serif-ja};
+  --font-mono: #{$mono-ja};
+}
 
-:root {
-  --font-sans: #{$font-sans};
-  --font-serif: #{$font-serif};
-  --font-mono: #{$font-mono};
-  --font-body: #{$font-body};
+[lang^="ko"] {
+  --font-sans: #{$sans-ko};
+  --font-serif: #{$serif-ko};
+  --font-mono: #{$mono-ko};
+}
+
+// Any element that explicitly changes language must re-evaluate the font
+// variables; otherwise it inherits the already-computed font-family from body.
+// :where() keeps specificity at zero so existing declarations win.
+:where([lang]) {
+  font-family: var(--font-sans);
 }
 
 body {
-  font-family: var(--font-body);
+  font-family: var(--font-sans);
   font-size: var(--font-size-base);
   line-height: var(--line-height);
   -webkit-font-smoothing: antialiased;
@@ -48,26 +133,9 @@ body {
   }
 }
 
-// CJK-specific font override.
-// Attribute selectors ([lang^=…]) on purpose instead of :lang(): :lang()
-// matches by *inherited* language, so in a zh/ja document it hits every
-// element — including chroma highlight spans inside <pre><code> — and
-// replaces the inherited mono stack with the proportional prose stack.
-// [lang^=…] only matches elements that carry the attribute explicitly,
-// so markup that never sets lang (code, its wrappers, …) is untouched.
-// ^= (prefix) instead of = (exact): Hugo's locale is zh-cn, not zh, so an
-// exact [lang="zh"] never matches <html lang="zh-cn">; the prefix also
-// covers three-letter forms like zho.
-[lang^="zh"] body,
-[lang^="ja"] body,
-body [lang^="zh"],
-body [lang^="ja"] {
-  font-family: $font-tricks, var(--font-body);
-}
-
 // Headings
 h1, h2, h3, h4, h5, h6 {
-  font-family: var(--font-body);
+  font-family: var(--font-sans);
   line-height: var(--line-height-heading);
 }
 
@@ -80,31 +148,38 @@ code, kbd, pre, samp {
 
 // Math
 math {
-  font-family: $math-font;
+  font-family: var(--font-math);
 }
 
 mtext {
-  font-family: var(--font-body);
+  font-family: var(--font-sans);
 }
 
 // CJK emphasis marker — dot below text
-span.cem {
-  font-style: normal;
-  padding: 0.2em 0;
-  background: {
-    image: radial-gradient(0.08em 0.08em at center center,
-        currentColor, currentColor 70%, transparent);
-    size: 1em 0.3em;
-    position: bottom left;
-    repeat: repeat-x;
-  }
-}
+// Old gradient-based implementation, kept for reference:
+// span.cem {
+//   font-style: normal;
+//   padding: 0.2em 0;
+//   background: {
+//     image: radial-gradient(0.08em 0.08em at center center,
+//         currentColor, currentColor 70%, transparent);
+//     size: 1em 0.3em;
+//     position: bottom left;
+//     repeat: repeat-x;
+//   }
+// }
+//
+// @media print {
+//   span.cem {
+//     text-emphasis: '\2022';
+//     text-emphasis-position: under;
+//   }
+// }
 
-@media print {
-  span.cem {
-    text-emphasis: '\2022';
-    text-emphasis-position: under;
-  }
+em.cem {
+  font-style: normal;
+  text-emphasis: filled dot;
+  text-emphasis-position: under;
 }
 
 // CJK del — line-through instead of strikethrough
@@ -136,7 +211,6 @@ u:lang(zh) {
 // Print: use sans-serif for bold elements in CJK context
 @media print {
   h1, h2, h3, strong, th {
-    font-family: $font-tricks, $font-sans;
     font-weight: bold;
   }
 }
