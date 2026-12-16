@@ -167,6 +167,28 @@
   font-weight: 500;
 }
 
+.entry-list-item[id] {
+  scroll-margin-top: 4.5rem;
+}
+
+// ============================================================
+// Archive categories (inline)
+// ============================================================
+
+.archive-categories {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5em;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.archive-category-count {
+  font-size: 0.75em;
+  color: #999;
+  font-weight: 400;
+}
+
 // ============================================================
 // Tag Cloud
 // ============================================================
@@ -286,4 +308,24 @@ details.spoiler > :not(summary) {
 
 details.spoiler > :last-child {
   padding-bottom: 1em;
+}
+
+// ============================================================
+// 404
+// ============================================================
+
+.not-found {
+  text-align: center;
+  padding: 4rem 0;
+}
+
+.not-found-title {
+  font-size: var(--font-size-h2);
+  font-weight: 300;
+  margin: 0 0 0.5rem;
+}
+
+.not-found-text {
+  color: #888;
+  margin-bottom: 1.5rem;
 }

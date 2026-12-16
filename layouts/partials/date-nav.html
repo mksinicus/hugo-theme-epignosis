@@ -1,0 +1,19 @@
+{{- $pages := .pages -}}
+{{- $months := slice -}}
+{{- range $pages -}}
+  {{- if not .Date.IsZero -}}
+    {{- $m := .Date.Format "2006-01" -}}
+    {{- if not (in $months $m) -}}
+      {{- $months = $months | append $m -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- with $months }}
+<aside class="toc date-toc" data-pagefind-ignore>
+  <ul>
+    {{- range . }}
+    <li><a href="#date-{{ . }}">{{ . }}</a></li>
+    {{- end }}
+  </ul>
+</aside>
+{{- end -}}

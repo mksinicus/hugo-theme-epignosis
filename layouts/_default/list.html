@@ -4,12 +4,12 @@
   {{ $cat = .Data.Term }}
 {{ end }}
 
+{{ if eq .Kind "taxonomy" }}
 <div class="list-header category-{{ $cat }}">
   <h1 class="list-title">{{ .Title }}</h1>
   {{ if .Content }}<div class="list-description">{{ .Content }}</div>{{ end }}
 </div>
 
-{{ if eq .Kind "taxonomy" }}
 <ul class="entry-list">
   {{ range .Data.Terms.Alphabetical }}
   <li class="entry-list-item">
@@ -20,25 +20,42 @@
   </li>
   {{ end }}
 </ul>
-{{ else if .Pages }}
-<ul class="entry-list">
-  {{ range .Pages }}
-  <li class="entry-list-item">
-    <a href="{{ .RelPermalink }}" class="entry-list-link">
-      <span class="entry-list-title">{{ .Title }}</span>
-      {{ range .Params.category }}
-      <span class="entry-list-category entry-category cat-{{ . }}">
-        {{ . }}
-      </span>
-      {{ end }}
-      {{ if .Date }}
-      <time class="entry-date" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006-01-02" }}</time>
-      {{ end }}
-    </a>
-  </li>
-  {{ end }}
-</ul>
 {{ else }}
-<p>暂无条目。</p>
+{{ $pages := .Pages }}
+<div class="content-area">
+  {{ partial "date-nav.html" (dict "pages" $pages) }}
+  <div class="article-body">
+    <div class="list-header category-{{ $cat }}">
+      <h1 class="list-title">{{ .Title }}</h1>
+      {{ if .Content }}<div class="list-description">{{ .Content }}</div>{{ end }}
+    </div>
+    {{ if $pages }}
+    <ul class="entry-list">
+      {{ range $i, $p := $pages }}
+      {{ $m := $p.Date.Format "2006-01" }}
+      {{ $isLastOfMonth := true }}
+      {{ if lt $i (sub (len $pages) 1) }}
+        {{ $isLastOfMonth = ne $m ((index $pages (add $i 1)).Date.Format "2006-01") }}
+      {{ end }}
+      <li class="entry-list-item"{{ if and (not $p.Date.IsZero) $isLastOfMonth }} id="date-{{ $m }}"{{ end }}>
+        <a href="{{ $p.RelPermalink }}" class="entry-list-link">
+          <span class="entry-list-title">{{ $p.Title }}</span>
+          {{ range $p.Params.category }}
+          <span class="entry-list-category entry-category cat-{{ . }}">
+            {{ . }}
+          </span>
+          {{ end }}
+          {{ if $p.Date }}
+          <time class="entry-date" datetime="{{ $p.Date.Format "2006-01-02" }}">{{ $p.Date.Format "2006-01-02" }}</time>
+          {{ end }}
+        </a>
+      </li>
+      {{ end }}
+    </ul>
+    {{ else }}
+    <p>暂无条目。</p>
+    {{ end }}
+  </div>
+</div>
 {{ end }}
 {{ end }}

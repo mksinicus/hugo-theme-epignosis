@@ -1,23 +1,42 @@
 {{ define "main" }}
-<div class="list-header">
-  <h1 class="list-title">{{ .Title }}</h1>
+{{ $pages := .Site.RegularPages }}
+<div class="content-area">
+  {{ partial "date-nav.html" (dict "pages" $pages) }}
+  <div class="article-body">
+    <div class="list-header">
+      <h1 class="list-title">{{ .Title }}</h1>
+    </div>
+    {{ with site.Taxonomies.category }}
+    <div class="archive-categories">
+      {{ range .Alphabetical }}
+      <a href="{{ .Page.RelPermalink }}" class="entry-category cat-{{ .Page.Data.Term }}">
+        {{ .Page.Title }} <span class="archive-category-count">{{ .Count }}</span>
+      </a>
+      {{ end }}
+    </div>
+    {{ end }}
+    <ul class="entry-list">
+      {{ range $i, $p := $pages }}
+      {{ $m := $p.Date.Format "2006-01" }}
+      {{ $isLastOfMonth := true }}
+      {{ if lt $i (sub (len $pages) 1) }}
+        {{ $isLastOfMonth = ne $m ((index $pages (add $i 1)).Date.Format "2006-01") }}
+      {{ end }}
+      <li class="entry-list-item"{{ if and (not $p.Date.IsZero) $isLastOfMonth }} id="date-{{ $m }}"{{ end }}>
+        <a href="{{ $p.RelPermalink }}" class="entry-list-link">
+          <span class="entry-list-title">{{ $p.Title }}</span>
+          {{ range $p.Params.category }}
+          <span class="entry-list-category entry-category cat-{{ . }}">
+            {{ . }}
+          </span>
+          {{ end }}
+          {{ with $p.Date }}
+          <time class="entry-date" datetime="{{ .Format "2006-01-02" }}">{{ .Format "2006-01-02" }}</time>
+          {{ end }}
+        </a>
+      </li>
+      {{ end }}
+    </ul>
+  </div>
 </div>
-
-<ul class="entry-list">
-  {{ range .Site.RegularPages }}
-  <li class="entry-list-item">
-    <a href="{{ .RelPermalink }}" class="entry-list-link">
-      <span class="entry-list-title">{{ .Title }}</span>
-      {{ range .Params.category }}
-      <span class="entry-list-category entry-category cat-{{ . }}">
-        {{ . }}
-      </span>
-      {{ end }}
-      {{ with .Date }}
-      <time class="entry-date" datetime="{{ .Format "2006-01-02" }}">{{ .Format "2006-01-02" }}</time>
-      {{ end }}
-    </a>
-  </li>
-  {{ end }}
-</ul>
 {{ end }}
