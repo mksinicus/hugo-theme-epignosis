@@ -37,7 +37,8 @@
 
 .site-title {
   font-size: 1.1em;
-  font-weight: 500;
+  font-weight: normal;
+  font-variant: small-caps;
   color: var(--color-fg);
   text-decoration: none;
   white-space: nowrap;
@@ -185,7 +186,7 @@
 
     &.active {
       color: var(--color-accent);
-      font-weight: 700;
+      font-weight: bold;
     }
   }
 
@@ -193,7 +194,7 @@
   &::before {
     content: "Contents";
     display: block;
-    font-weight: 600;
+    font-weight: bold;
     text-align: center;
     margin-bottom: 0.5em;
     font-size: 1.1em;
@@ -215,7 +216,7 @@
   color: inherit;
   text-align: left;
   cursor: pointer;
-  font-weight: 700;
+  font-weight: bold;
   display: flex;
   align-items: center;
   gap: 0.4em;

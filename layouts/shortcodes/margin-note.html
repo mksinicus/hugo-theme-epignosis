@@ -1,1 +1,1 @@
-<div class="margin-note">{{ .Inner | markdownify }}</div>
+<div class="margin-note">{{ .Inner | .Page.RenderString (dict "display" "block") }}</div>

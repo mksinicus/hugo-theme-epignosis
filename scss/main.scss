@@ -41,7 +41,7 @@
   gap: 0.3em;
   padding: 0.2em 0.7em;
   border-radius: 2em;
-  font-weight: 500;
+  font-weight: normal;
   text-decoration: none;
   font-size: 0.85em;
   letter-spacing: 0.03em;
@@ -113,7 +113,7 @@
 
 .list-title {
   font-size: var(--font-size-h2);
-  font-weight: 300;
+  font-weight: normal;
   margin: 0 0 0.5rem;
 }
 
@@ -157,7 +157,7 @@
 
 .entry-list-title {
   font-size: 1.05em;
-  font-weight: 500;
+  font-weight: normal;
   color: var(--color-fg);
 }
 
@@ -175,7 +175,7 @@
   margin-left: auto;
   color: #999;
   font-size: var(--font-size-small);
-  font-weight: 500;
+  font-weight: normal;
 }
 
 .entry-list-item[id] {
@@ -197,7 +197,7 @@
 .archive-category-count {
   font-size: 0.75em;
   color: #999;
-  font-weight: 400;
+  font-weight: normal;
 }
 
 // ============================================================
@@ -314,7 +314,7 @@
 .tag-chip-count {
   font-size: 0.7em;
   color: #999;
-  font-weight: 400;
+  font-weight: normal;
 }
 
 // Category-specific list classes (for taxonomy term pages)
@@ -356,7 +356,7 @@ details.spoiler {
 details.spoiler > summary {
   padding: 0.6em 1em;
   cursor: pointer;
-  font-weight: 500;
+  font-weight: normal;
   font-size: 0.95em;
   color: var(--color-fg);
   background: var(--color-surface);
@@ -405,7 +405,7 @@ details.spoiler > :not(summary) {
 
 .not-found-title {
   font-size: var(--font-size-h2);
-  font-weight: 300;
+  font-weight: normal;
   margin: 0 0 0.5rem;
 }
 

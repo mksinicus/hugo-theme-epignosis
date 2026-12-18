@@ -207,7 +207,7 @@ h3,
 h4,
 h5,
 h6 {
-  font-weight: 600
+  font-weight: 700
 }
 blockquote,
 dl,
@@ -284,7 +284,7 @@ table {
 }
 th {
   text-align: center;
-  font-weight: 600
+  font-weight: 700
 }
 td,
 th {
@@ -491,7 +491,8 @@ mark {
 }
 .site-title {
   font-size: 1.1em;
-  font-weight: 500;
+  font-weight: 400;
+  font-variant: small-caps;
   color: var(--color-fg);
   text-decoration: none;
   white-space: nowrap;
@@ -601,7 +602,7 @@ mark {
 .toc::before {
   content: "Contents";
   display: block;
-  font-weight: 600;
+  font-weight: 700;
   text-align: center;
   margin-bottom: .5em;
   font-size: 1.1em;
@@ -803,7 +804,7 @@ pagefind-modal-trigger::part(button):hover {
   display: inline-block;
   margin-bottom: .3em;
   font-size: 1.05em;
-  font-weight: 500;
+  font-weight: 400;
   color: var(--color-fg)
 }
 .search-result-title:hover {
@@ -852,7 +853,7 @@ pagefind-modal-trigger::part(button):hover {
 }
 .search-page-btn[aria-current=page] {
   color: #fff;
-  font-weight: 600;
+  font-weight: 700;
   background: var(--color-accent);
   border-color: var(--color-accent)
 }
@@ -957,7 +958,7 @@ pagefind-modal-trigger::part(button):hover {
   gap: .3em;
   padding: .2em .7em;
   border-radius: 2em;
-  font-weight: 500;
+  font-weight: 400;
   text-decoration: none;
   font-size: .85em;
   letter-spacing: .03em;
@@ -1012,7 +1013,7 @@ pagefind-modal-trigger::part(button):hover {
 }
 .list-title {
   font-size: var(--font-size-h2);
-  font-weight: 300;
+  font-weight: 400;
   margin: 0 0 .5rem
 }
 .list-description {
@@ -1049,7 +1050,7 @@ pagefind-modal-trigger::part(button):hover {
 }
 .entry-list-title {
   font-size: 1.05em;
-  font-weight: 500;
+  font-weight: 400;
   color: var(--color-fg)
 }
 .entry-list-category {
@@ -1064,7 +1065,7 @@ pagefind-modal-trigger::part(button):hover {
   margin-left: auto;
   color: #999;
   font-size: var(--font-size-small);
-  font-weight: 500
+  font-weight: 400
 }
 .entry-list-item[id] {
   scroll-margin-top: 4.5rem
@@ -1201,7 +1202,7 @@ details.spoiler[open] summary {
 details.spoiler > summary {
   padding: .6em 1em;
   cursor: pointer;
-  font-weight: 500;
+  font-weight: 400;
   font-size: .95em;
   color: var(--color-fg);
   background: var(--color-surface);
@@ -1237,7 +1238,7 @@ details.spoiler > :not(summary) {
 }
 .not-found-title {
   font-size: var(--font-size-h2);
-  font-weight: 300;
+  font-weight: 400;
   margin: 0 0 .5rem
 }
 .not-found-text {

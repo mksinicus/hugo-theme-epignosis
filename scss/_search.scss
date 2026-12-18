@@ -88,7 +88,7 @@
   display: inline-block;
   margin-bottom: 0.3em;
   font-size: 1.05em;
-  font-weight: 500;
+  font-weight: normal;
   color: var(--color-fg);
 
   &:hover {
@@ -145,7 +145,7 @@
 
   &[aria-current="page"] {
     color: #fff;
-    font-weight: 600;
+    font-weight: bold;
     background: var(--color-accent);
     border-color: var(--color-accent);
   }

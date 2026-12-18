@@ -13,7 +13,7 @@
 
 .home-title {
   font-size: clamp(2rem, 5vw, 3.5rem);
-  font-weight: 300;
+  font-weight: normal;
   letter-spacing: 0.03em;
   margin: 0 0 0.5rem;
   color: var(--color-fg);
@@ -23,7 +23,7 @@
   font-size: 1.1em;
   color: #888;
   margin: 0 0 2.5rem;
-  font-weight: 300;
+  font-weight: normal;
   max-width: 36rem;
   line-height: 1.6;
 }
@@ -75,7 +75,7 @@
 }
 
 .home-cat-label {
-  font-weight: 500;
+  font-weight: normal;
 }
 
 .home-cat-count {
