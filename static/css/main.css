@@ -50,25 +50,25 @@
 }
 :root,
 [lang] {
-  --font-sans: Inter,system-ui,-apple-system,BlinkMacSystemFont,Segoe UI Variable Text,Segoe UI,Roboto,Helvetica Neue,Arial,Noto Sans,Liberation Sans,DejaVu Sans,sans-serif;
-  --font-serif: Gentium,Gentium Plus,ui-serif,New York,Georgia,Cambria,Times New Roman,Times,Noto Serif,Liberation Serif,DejaVu Serif,serif;
-  --font-mono: Iosevka Term Slab,Iosevka Slab,Iosevka,ui-monospace,SF Mono,SFMono-Regular,Menlo,Consolas,Cascadia Mono,Liberation Mono,Noto Sans Mono,DejaVu Sans Mono,monospace;
-  --font-math: STIX Two Math,Fira Math,math,serif
+  --font-sans: Inter,Segoe UI Variable Text,Segoe UI,Roboto,Helvetica Neue,Arial,Noto Sans,Liberation Sans,DejaVu Sans,system-ui,-apple-system,BlinkMacSystemFont,sans-serif;
+  --font-serif: Gentium,Gentium Plus,New York,Georgia,Cambria,Times New Roman,Times,Noto Serif,Liberation Serif,DejaVu Serif,ui-serif,serif;
+  --font-mono: Iosevka Term Slab,Iosevka Slab,Iosevka,SF Mono,SFMono-Regular,Menlo,Consolas,Cascadia Mono,Liberation Mono,Noto Sans Mono,DejaVu Sans Mono,ui-monospace,monospace;
+  --font-math: TeX Gyre Termes Math,STIX Two Math,Latin Modern Math,Cambria Math,Noto Sans Math,DejaVu Math TeX Gyre,Symbol,math,serif
 }
 [lang^=zh] {
-  --font-sans: Sarasa Gothic SC,PingFang SC,Hiragino Sans GB,Microsoft YaHei UI,Microsoft YaHei,Noto Sans CJK SC,Noto Sans SC,Source Han Sans SC,WenQuanYi Micro Hei,sans-serif;
-  --font-serif: Source Han Serif SC,Songti SC,STSong,SimSun,NSimSun,Noto Serif CJK SC,Noto Serif SC,serif;
-  --font-mono: Sarasa Mono Slab SC,Sarasa Mono SC,Noto Sans Mono CJK SC,ui-monospace,SF Mono,SFMono-Regular,Menlo,Consolas,Cascadia Mono,Liberation Mono,Noto Sans Mono,DejaVu Sans Mono,monospace
+  --font-sans: Sarasa Gothic SC,Source Han Sans SC,Noto Sans CJK SC,Inter,Segoe UI Variable Text,Segoe UI,Roboto,Helvetica Neue,Arial,Noto Sans,Liberation Sans,DejaVu Sans,PingFang SC,Hiragino Sans GB,Microsoft YaHei UI,Microsoft YaHei,Noto Sans SC,WenQuanYi Micro Hei,system-ui,-apple-system,BlinkMacSystemFont,sans-serif;
+  --font-serif: Source Han Serif SC,Noto Serif CJK SC,Gentium,Gentium Plus,New York,Georgia,Cambria,Times New Roman,Times,Noto Serif,Liberation Serif,DejaVu Serif,Songti SC,STSong,SimSun,NSimSun,Noto Serif SC,ui-serif,serif;
+  --font-mono: Sarasa Mono Slab SC,Sarasa Mono SC,Noto Sans Mono CJK SC,Iosevka Term Slab,Iosevka Slab,Iosevka,SF Mono,SFMono-Regular,Menlo,Consolas,Cascadia Mono,Liberation Mono,Noto Sans Mono,DejaVu Sans Mono,ui-monospace,monospace
 }
 [lang^=ja] {
-  --font-sans: Sarasa Gothic J,Hiragino Sans,Hiragino Kaku Gothic ProN,Yu Gothic UI,Yu Gothic,Meiryo,Noto Sans CJK JP,Noto Sans JP,Source Han Sans JP,Sarasa Gothic SC,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,Noto Sans SC,Source Han Sans SC,sans-serif;
-  --font-serif: Source Han Serif JP,Hiragino Mincho ProN,Yu Mincho,Noto Serif CJK JP,Noto Serif JP,Source Han Serif SC,Songti SC,SimSun,Noto Serif CJK SC,serif;
-  --font-mono: Sarasa Mono Slab J,Sarasa Mono J,Noto Sans Mono CJK JP,Sarasa Mono Slab SC,Sarasa Mono SC,Noto Sans Mono CJK SC,ui-monospace,SF Mono,SFMono-Regular,Menlo,Consolas,Cascadia Mono,Liberation Mono,Noto Sans Mono,DejaVu Sans Mono,monospace
+  --font-sans: Sarasa Gothic J,Source Han Sans JP,Noto Sans CJK JP,Inter,Segoe UI Variable Text,Segoe UI,Roboto,Helvetica Neue,Arial,Noto Sans,Liberation Sans,DejaVu Sans,Hiragino Sans,Hiragino Kaku Gothic ProN,Yu Gothic UI,Yu Gothic,Meiryo,Noto Sans JP,Sarasa Gothic SC,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,Noto Sans SC,Source Han Sans SC,system-ui,-apple-system,BlinkMacSystemFont,sans-serif;
+  --font-serif: Source Han Serif JP,Noto Serif CJK JP,Gentium,Gentium Plus,New York,Georgia,Cambria,Times New Roman,Times,Noto Serif,Liberation Serif,DejaVu Serif,Hiragino Mincho ProN,Yu Mincho,Noto Serif JP,Source Han Serif SC,Songti SC,SimSun,Noto Serif CJK SC,ui-serif,serif;
+  --font-mono: Sarasa Mono Slab J,Sarasa Mono J,Noto Sans Mono CJK JP,Iosevka Term Slab,Iosevka Slab,Iosevka,SF Mono,SFMono-Regular,Menlo,Consolas,Cascadia Mono,Liberation Mono,Noto Sans Mono,DejaVu Sans Mono,Sarasa Mono Slab SC,Sarasa Mono SC,Noto Sans Mono CJK SC,ui-monospace,monospace
 }
 [lang^=ko] {
-  --font-sans: Sarasa Gothic K,Apple SD Gothic Neo,Malgun Gothic,Noto Sans CJK KR,Noto Sans KR,Source Han Sans KR,Sarasa Gothic SC,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,Noto Sans SC,Source Han Sans SC,sans-serif;
-  --font-serif: Source Han Serif KR,AppleMyungjo,Batang,Noto Serif CJK KR,Noto Serif KR,Source Han Serif SC,Songti SC,SimSun,Noto Serif CJK SC,serif;
-  --font-mono: Sarasa Mono Slab K,Sarasa Mono K,Noto Sans Mono CJK KR,Sarasa Mono Slab SC,Sarasa Mono SC,Noto Sans Mono CJK SC,ui-monospace,SF Mono,SFMono-Regular,Menlo,Consolas,Cascadia Mono,Liberation Mono,Noto Sans Mono,DejaVu Sans Mono,monospace
+  --font-sans: Sarasa Gothic K,Source Han Sans KR,Noto Sans CJK KR,Inter,Segoe UI Variable Text,Segoe UI,Roboto,Helvetica Neue,Arial,Noto Sans,Liberation Sans,DejaVu Sans,Apple SD Gothic Neo,Malgun Gothic,Noto Sans KR,Sarasa Gothic SC,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,Noto Sans SC,Source Han Sans SC,system-ui,-apple-system,BlinkMacSystemFont,sans-serif;
+  --font-serif: Source Han Serif KR,Noto Serif CJK KR,Gentium,Gentium Plus,New York,Georgia,Cambria,Times New Roman,Times,Noto Serif,Liberation Serif,DejaVu Serif,AppleMyungjo,Batang,Noto Serif KR,Source Han Serif SC,Songti SC,SimSun,Noto Serif CJK SC,ui-serif,serif;
+  --font-mono: Sarasa Mono Slab K,Sarasa Mono K,Noto Sans Mono CJK KR,Iosevka Term Slab,Iosevka Slab,Iosevka,SF Mono,SFMono-Regular,Menlo,Consolas,Cascadia Mono,Liberation Mono,Noto Sans Mono,DejaVu Sans Mono,Sarasa Mono Slab SC,Sarasa Mono SC,Noto Sans Mono CJK SC,ui-monospace,monospace
 }
 :where([lang]) {
   font-family: var(--font-sans)
@@ -658,6 +658,10 @@ mark {
   hyphens: auto
 }
 @media (min-width:1120px) {
+  .page:has(.content-area > .toc) > .page-header {
+    margin-left: calc(var(--aside-width) + 2rem);
+    max-width: var(--max-width)
+  }
   .toc {
     position: sticky;
     top: 4rem;
@@ -1231,6 +1235,9 @@ details.spoiler[open] > summary::before {
 }
 details.spoiler > :not(summary) {
   padding: .5em 1em
+}
+details.spoiler > .spoiler-content > :last-child {
+  margin-bottom: 0
 }
 .not-found {
   text-align: center;

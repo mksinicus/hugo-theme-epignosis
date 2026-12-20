@@ -142,6 +142,15 @@
   }
 }
 
+// Entry header sits above .content-area, so indent it to line up with the
+// article body (beside the TOC) once the aside is shown.
+@media (min-width: 1120px) {
+  .page:has(.content-area > .toc) > .page-header {
+    margin-left: calc(var(--aside-width) + 2rem);
+    max-width: var(--max-width);
+  }
+}
+
 // ============================================================
 // Table of Contents (aside)
 // ============================================================

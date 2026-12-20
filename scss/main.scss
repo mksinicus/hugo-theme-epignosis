@@ -393,6 +393,10 @@ details.spoiler > :not(summary) {
   padding: 0.5em 1em;
 }
 
+details.spoiler > .spoiler-content {
+  @include shared.no-last-margin;
+}
+
 
 // ============================================================
 // 404

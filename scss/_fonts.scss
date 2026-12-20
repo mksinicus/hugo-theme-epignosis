@@ -1,92 +1,107 @@
+@use 'sass:list';
+
 // Epignosis — Fonts
 // Language-aware font stacks. Each explicit lang attribute can redefine the
 // font variables; elements without lang inherit from their nearest ancestor.
+//
+// Each stack is composed as:
+//   preferred → Latin stack (without its system fallback) → script fallback → system fallback
+// Generic families come last so a reader without CJK fonts still gets the
+// intended Latin faces before the system fallback.
 
-// Generic / Latin
-$sans-latin: "Inter",
-  system-ui, -apple-system, BlinkMacSystemFont,
-  "Segoe UI Variable Text", "Segoe UI", Roboto,
+@function font-stack($parts...) {
+  $result: ();
+  @each $part in $parts {
+    $result: list.join($result, $part, $separator: comma);
+  }
+  @return $result;
+}
+
+// Latin parts
+$sans-latin-preferred: "Inter";
+$sans-latin-fallback: "Segoe UI Variable Text", "Segoe UI", Roboto,
   "Helvetica Neue", Arial, "Noto Sans",
-  "Liberation Sans", "DejaVu Sans", sans-serif;
+  "Liberation Sans", "DejaVu Sans";
+$sans-system: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
 
-$serif-latin: "Gentium", "Gentium Plus",
-  ui-serif, "New York", Georgia, Cambria,
+$serif-latin-preferred: "Gentium", "Gentium Plus";
+$serif-latin-fallback: "New York", Georgia, Cambria,
   "Times New Roman", Times,
-  "Noto Serif", "Liberation Serif", "DejaVu Serif", serif;
+  "Noto Serif", "Liberation Serif", "DejaVu Serif";
+$serif-system: ui-serif, serif;
 
-$mono-latin: "Iosevka Term Slab", "Iosevka Slab", "Iosevka",
-  ui-monospace, "SF Mono", SFMono-Regular, Menlo,
+$mono-latin-preferred: "Iosevka Term Slab", "Iosevka Slab", "Iosevka";
+$mono-latin-fallback: "SF Mono", SFMono-Regular, Menlo,
   Consolas, "Cascadia Mono",
-  "Liberation Mono", "Noto Sans Mono", "DejaVu Sans Mono", monospace;
+  "Liberation Mono", "Noto Sans Mono", "DejaVu Sans Mono";
+$mono-system: ui-monospace, monospace;
+
+// Latin stacks: preferred → fallback → system fallback
+$sans-latin: font-stack($sans-latin-preferred, $sans-latin-fallback, $sans-system);
+$serif-latin: font-stack($serif-latin-preferred, $serif-latin-fallback, $serif-system);
+$mono-latin: font-stack($mono-latin-preferred, $mono-latin-fallback, $mono-system);
+
+// Latin core reused in language stacks: preferred → fallback (no system)
+$sans-latin-core: font-stack($sans-latin-preferred, $sans-latin-fallback);
+$serif-latin-core: font-stack($serif-latin-preferred, $serif-latin-fallback);
+$mono-latin-core: font-stack($mono-latin-preferred, $mono-latin-fallback);
 
 // Chinese (shared by all zh variants)
-$sans-zh: "Sarasa Gothic SC",
-  "PingFang SC", "Hiragino Sans GB",
+$sans-zh-preferred: "Sarasa Gothic SC", "Source Han Sans SC", "Noto Sans CJK SC";
+$sans-zh-fallback: "PingFang SC", "Hiragino Sans GB",
   "Microsoft YaHei UI", "Microsoft YaHei",
-  "Noto Sans CJK SC", "Noto Sans SC",
-  "Source Han Sans SC", "WenQuanYi Micro Hei", sans-serif;
+  "Noto Sans SC", "WenQuanYi Micro Hei";
+$sans-zh: font-stack($sans-zh-preferred, $sans-latin-core, $sans-zh-fallback, $sans-system);
 
-$serif-zh: "Source Han Serif SC",
-  "Songti SC", STSong,
-  SimSun, NSimSun,
-  "Noto Serif CJK SC", "Noto Serif SC", serif;
+$serif-zh-preferred: "Source Han Serif SC", "Noto Serif CJK SC";
+$serif-zh-fallback: "Songti SC", STSong, SimSun, NSimSun, "Noto Serif SC";
+$serif-zh: font-stack($serif-zh-preferred, $serif-latin-core, $serif-zh-fallback, $serif-system);
 
-$mono-zh: "Sarasa Mono Slab SC", "Sarasa Mono SC",
-  "Noto Sans Mono CJK SC",
-  ui-monospace, "SF Mono", SFMono-Regular, Menlo,
-  Consolas, "Cascadia Mono",
-  "Liberation Mono", "Noto Sans Mono", "DejaVu Sans Mono", monospace;
+$mono-zh-preferred: "Sarasa Mono Slab SC", "Sarasa Mono SC", "Noto Sans Mono CJK SC";
+$mono-zh: font-stack($mono-zh-preferred, $mono-latin-core, $mono-system);
 
 // Japanese
-$sans-ja: "Sarasa Gothic J",
-  "Hiragino Sans", "Hiragino Kaku Gothic ProN",
+$sans-ja-preferred: "Sarasa Gothic J", "Source Han Sans JP", "Noto Sans CJK JP";
+$sans-ja-fallback: "Hiragino Sans", "Hiragino Kaku Gothic ProN",
   "Yu Gothic UI", "Yu Gothic", Meiryo,
-  "Noto Sans CJK JP", "Noto Sans JP",
-  "Source Han Sans JP",
-  "Sarasa Gothic SC",
-  "PingFang SC", "Microsoft YaHei",
-  "Noto Sans CJK SC", "Noto Sans SC", "Source Han Sans SC",
-  sans-serif;
+  "Noto Sans JP",
+  "Sarasa Gothic SC", "PingFang SC", "Microsoft YaHei",
+  "Noto Sans CJK SC", "Noto Sans SC", "Source Han Sans SC";
+$sans-ja: font-stack($sans-ja-preferred, $sans-latin-core, $sans-ja-fallback, $sans-system);
 
-$serif-ja: "Source Han Serif JP",
-  "Hiragino Mincho ProN", "Yu Mincho",
-  "Noto Serif CJK JP", "Noto Serif JP",
+$serif-ja-preferred: "Source Han Serif JP", "Noto Serif CJK JP";
+$serif-ja-fallback: "Hiragino Mincho ProN", "Yu Mincho",
+  "Noto Serif JP",
   "Source Han Serif SC",
-  "Songti SC", SimSun, "Noto Serif CJK SC", serif;
+  "Songti SC", SimSun, "Noto Serif CJK SC";
+$serif-ja: font-stack($serif-ja-preferred, $serif-latin-core, $serif-ja-fallback, $serif-system);
 
-$mono-ja: "Sarasa Mono Slab J", "Sarasa Mono J",
-  "Noto Sans Mono CJK JP",
-  "Sarasa Mono Slab SC", "Sarasa Mono SC",
-  "Noto Sans Mono CJK SC",
-  ui-monospace, "SF Mono", SFMono-Regular, Menlo,
-  Consolas, "Cascadia Mono",
-  "Liberation Mono", "Noto Sans Mono", "DejaVu Sans Mono", monospace;
+$mono-ja-preferred: "Sarasa Mono Slab J", "Sarasa Mono J", "Noto Sans Mono CJK JP";
+$mono-ja-fallback: "Sarasa Mono Slab SC", "Sarasa Mono SC", "Noto Sans Mono CJK SC";
+$mono-ja: font-stack($mono-ja-preferred, $mono-latin-core, $mono-ja-fallback, $mono-system);
 
 // Korean
-$sans-ko: "Sarasa Gothic K",
-  "Apple SD Gothic Neo", "Malgun Gothic",
-  "Noto Sans CJK KR", "Noto Sans KR",
-  "Source Han Sans KR",
-  "Sarasa Gothic SC",
-  "PingFang SC", "Microsoft YaHei",
-  "Noto Sans CJK SC", "Noto Sans SC", "Source Han Sans SC",
-  sans-serif;
+$sans-ko-preferred: "Sarasa Gothic K", "Source Han Sans KR", "Noto Sans CJK KR";
+$sans-ko-fallback: "Apple SD Gothic Neo", "Malgun Gothic",
+  "Noto Sans KR",
+  "Sarasa Gothic SC", "PingFang SC", "Microsoft YaHei",
+  "Noto Sans CJK SC", "Noto Sans SC", "Source Han Sans SC";
+$sans-ko: font-stack($sans-ko-preferred, $sans-latin-core, $sans-ko-fallback, $sans-system);
 
-$serif-ko: "Source Han Serif KR",
-  AppleMyungjo, Batang,
-  "Noto Serif CJK KR", "Noto Serif KR",
+$serif-ko-preferred: "Source Han Serif KR", "Noto Serif CJK KR";
+$serif-ko-fallback: AppleMyungjo, Batang,
+  "Noto Serif KR",
   "Source Han Serif SC",
-  "Songti SC", SimSun, "Noto Serif CJK SC", serif;
+  "Songti SC", SimSun, "Noto Serif CJK SC";
+$serif-ko: font-stack($serif-ko-preferred, $serif-latin-core, $serif-ko-fallback, $serif-system);
 
-$mono-ko: "Sarasa Mono Slab K", "Sarasa Mono K",
-  "Noto Sans Mono CJK KR",
-  "Sarasa Mono Slab SC", "Sarasa Mono SC",
-  "Noto Sans Mono CJK SC",
-  ui-monospace, "SF Mono", SFMono-Regular, Menlo,
-  Consolas, "Cascadia Mono",
-  "Liberation Mono", "Noto Sans Mono", "DejaVu Sans Mono", monospace;
+$mono-ko-preferred: "Sarasa Mono Slab K", "Sarasa Mono K", "Noto Sans Mono CJK KR";
+$mono-ko-fallback: "Sarasa Mono Slab SC", "Sarasa Mono SC", "Noto Sans Mono CJK SC";
+$mono-ko: font-stack($mono-ko-preferred, $mono-latin-core, $mono-ko-fallback, $mono-system);
 
-$math-font: "STIX Two Math", "Fira Math", math, serif;
+$math-font: "TeX Gyre Termes Math", "STIX Two Math", "Latin Modern Math",
+  "Cambria Math", "Noto Sans Math", "DejaVu Math TeX Gyre",
+  "Symbol", math, serif;
 
 :root,
 [lang] {

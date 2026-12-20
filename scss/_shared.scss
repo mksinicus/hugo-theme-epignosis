@@ -8,6 +8,12 @@
 // Mixins
 // ============================================================
 
+@mixin no-last-margin {
+  & > :last-child {
+    margin-bottom: 0;
+  }
+}
+
 @mixin card($bg, $border-color) {
   background: $bg;
   border-left: 5px solid $border-color;
@@ -20,9 +26,7 @@
     padding-right: 0;
   }
 
-  & > :last-child {
-    margin-bottom: 0;
-  }
+  @include no-last-margin;
 }
 
 // ============================================================
