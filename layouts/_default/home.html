@@ -1,6 +1,6 @@
 {{ define "main" }}
 <div class="home-hero">
-  <h1 class="home-title">{{ .Title }}</h1>
+  <h1 class="home-title">{{ .Title | markdownify }}</h1>
   {{ with .Description }}
   <p class="home-subtitle">{{ . }}</p>
   {{ end }}
