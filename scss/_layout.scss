@@ -143,11 +143,16 @@
 }
 
 // Entry header sits above .content-area, so indent it to line up with the
-// article body (beside the TOC) once the aside is shown.
+// article body (beside the TOC). Every entry page reserves the aside column,
+// whether or not a TOC is present, so header and body stay put from page to page.
 @media (min-width: 1120px) {
-  .page:has(.content-area > .toc) > .page-header {
+  .page > .page-header {
     margin-left: calc(var(--aside-width) + 2rem);
     max-width: var(--max-width);
+  }
+
+  .page > .article-body {
+    margin-left: calc(var(--aside-width) + 2rem);
   }
 }
 
@@ -159,7 +164,7 @@
   border: 1px solid var(--color-border-light);
   border-radius: var(--radius-md);
   background: var(--color-surface);
-  padding: 0.75em;
+  padding: 0.75em 2em;
   font-size: 0.9em;
   line-height: 1.5;
 
@@ -168,6 +173,10 @@
     top: 4rem;
     max-height: 88vh;
     overflow-y: auto;
+  }
+
+  nav > ul {
+    padding-left: 0;
   }
 
   ul {

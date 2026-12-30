@@ -1,0 +1,9 @@
+{{ if isset .Params "summary" }}
+  {{ with .Params.summary }}
+  <span class="entry-list-excerpt">{{ . }}</span>
+  {{ end }}
+{{ else }}
+  {{ with .Plain | htmlUnescape | truncate 100 }}
+  <span class="entry-list-excerpt">{{ . }}</span>
+  {{ end }}
+{{ end }}

@@ -48,6 +48,7 @@
           {{ if $p.Date }}
           <time class="entry-date" datetime="{{ $p.Date.Format "2006-01-02" }}">{{ $p.Date.Format "2006-01-02" }}</time>
           {{ end }}
+          {{ partial "entry-excerpt.html" $p }}
         </a>
       </li>
       {{ end }}

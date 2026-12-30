@@ -33,10 +33,11 @@
     {{ end }}
   </header>
 
-  {{ if .TableOfContents }}
+  {{ $toc := .TableOfContents }}
+  {{ if strings.Contains $toc "<a " }}
   <div class="content-area">
     <aside class="toc" data-pagefind-ignore>
-      {{ .TableOfContents }}
+      {{ $toc }}
     </aside>
     <div class="article-body">
       {{ .Content }}
