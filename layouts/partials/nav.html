@@ -1,6 +1,6 @@
 <header class="site-header" lang="{{ .Site.Language.Locale }}">
   <div class="header-inner">
-    <a href="{{ "" | relURL }}" class="site-title">{{ .Site.Title }}</a>
+    <a href="{{ "" | relURL }}" class="site-title">{{ .Site.Title | markdownify }}</a>
     <nav class="site-nav">
       <a href="{{ "category/nous/" | relURL }}" class="nav-link">Nous</a>
       <a href="{{ "category/physis/" | relURL }}" class="nav-link">Physis</a>

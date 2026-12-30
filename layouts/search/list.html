@@ -1,7 +1,7 @@
 {{ define "main" }}
 <div class="search-page">
   <header class="list-header">
-    <h1 class="list-title">{{ .Title }}</h1>
+    <h1 class="list-title">{{ .Title | markdownify }}</h1>
     {{ with .Content }}<div class="list-description">{{ . }}</div>{{ end }}
   </header>
 

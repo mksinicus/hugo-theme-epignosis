@@ -6,7 +6,7 @@
 
 {{ if eq .Kind "taxonomy" }}
 <div class="list-header category-{{ $cat }}">
-  <h1 class="list-title">{{ .Title }}</h1>
+  <h1 class="list-title">{{ .Title | markdownify }}</h1>
   {{ if .Content }}<div class="list-description">{{ .Content }}</div>{{ end }}
 </div>
 
@@ -14,7 +14,7 @@
   {{ range .Data.Terms.Alphabetical }}
   <li class="entry-list-item">
     <a href="{{ .Page.RelPermalink }}" class="entry-list-link">
-      <span class="entry-list-title">{{ .Page.Title }}</span>
+      <span class="entry-list-title">{{ .Page.Title | markdownify }}</span>
       <span class="entry-list-count">{{ .Count }}</span>
     </a>
   </li>
@@ -26,7 +26,7 @@
   {{ partial "date-nav.html" (dict "pages" $pages) }}
   <div class="article-body">
     <div class="list-header category-{{ $cat }}">
-      <h1 class="list-title">{{ .Title }}</h1>
+      <h1 class="list-title">{{ .Title | markdownify }}</h1>
       {{ if .Content }}<div class="list-description">{{ .Content }}</div>{{ end }}
     </div>
     {{ if $pages }}
@@ -39,7 +39,7 @@
       {{ end }}
       <li class="entry-list-item"{{ if and (not $p.Date.IsZero) $isFirstOfMonth }} id="date-{{ $m }}"{{ end }}>
         <a href="{{ $p.RelPermalink }}" class="entry-list-link">
-          <span class="entry-list-title">{{ $p.Title }}</span>
+          <span class="entry-list-title">{{ $p.Title | markdownify }}</span>
           {{ range $p.Params.category }}
           <span class="entry-list-category entry-category cat-{{ . }}">
             {{ . }}
