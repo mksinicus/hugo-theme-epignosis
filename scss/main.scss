@@ -210,18 +210,6 @@
 // Tag Cloud
 // ============================================================
 
-// Keep the tag page's outer width identical to the archive page regardless of
-// which tag panel is visible.
-.site-main--list:has(.tag-page) {
-  width: 100%;
-}
-
-@media (min-width: 1120px) {
-  .site-main--list:has(.tag-page) {
-    max-width: calc(var(--aside-width) + 2rem + var(--max-width) + 2 * var(--content-padding));
-  }
-}
-
 .tag-page {
   row-gap: 0;
 }

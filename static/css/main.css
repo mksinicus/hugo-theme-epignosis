@@ -541,9 +541,6 @@ mark {
   margin: 2rem auto;
   padding: 0 var(--content-padding)
 }
-.site-main--list {
-  width: unset
-}
 .content-area {
   display: grid;
   grid-template-columns: minmax(0,1fr);
@@ -688,17 +685,24 @@ mark {
   blockquote .margin-note {
     margin-right: -11.5rem
   }
-  .site-main--list:has(.tag-page) {
-    max-width: calc(var(--aside-width) + 2rem + var(--max-width) + 2 * var(--content-padding))
-  }
 }
 .site-footer {
   border-top: 1px solid var(--color-border-light);
   padding: 1.5rem var(--content-padding);
-  text-align: center;
+  text-align: left;
   font-size: var(--font-size-small);
   color: #999;
-  margin-top: auto
+  margin-top: auto;
+  width: 100%;
+  max-width: var(--max-width);
+  margin-left: auto;
+  margin-right: auto
+}
+@media (min-width:1120px) {
+  .site-footer {
+    max-width: var(--max-width-wide);
+    padding-left: calc(var(--content-padding) + var(--aside-width) + 2rem)
+  }
 }
 pagefind-filter-dropdown,
 pagefind-filter-pane,
@@ -1096,9 +1100,6 @@ pagefind-modal-trigger::part(button):hover {
   font-size: .75em;
   color: #999;
   font-weight: 400
-}
-.site-main--list:has(.tag-page) {
-  width: 100%
 }
 .tag-page {
   row-gap: 0
