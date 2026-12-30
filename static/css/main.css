@@ -665,6 +665,10 @@ mark {
   .page > .article-body {
     margin-left: calc(var(--aside-width) + 2rem)
   }
+  .site-main:has(.home-hero) .home-hero {
+    margin-left: calc(var(--aside-width) + 2rem);
+    max-width: var(--max-width)
+  }
   .toc {
     position: sticky;
     top: 4rem;
