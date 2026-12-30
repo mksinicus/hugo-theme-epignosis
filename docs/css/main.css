@@ -1074,8 +1074,7 @@ pagefind-modal-trigger::part(button):hover {
   display: block;
   flex-basis: 100%;
   color: #999;
-  font-size: var(--font-size-small);
-  margin-top: .3em
+  font-size: var(--font-size-small)
 }
 .entry-list-count {
   margin-left: auto;
