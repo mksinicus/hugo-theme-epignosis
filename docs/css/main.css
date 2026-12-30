@@ -34,7 +34,7 @@
   --line-height: 1.6;
   --line-height-heading: 1.3;
   --font-size-base: 16px;
-  --font-size-small: 0.8em;
+  --font-size-small: 0.9em;
   --font-size-code: 0.9em;
   --font-size-h1: 2em;
   --font-size-h2: 1.5em;
@@ -571,9 +571,12 @@ mark {
   border: 1px solid var(--color-border-light);
   border-radius: var(--radius-md);
   background: var(--color-surface);
-  padding: .75em;
+  padding: .75em 2em;
   font-size: .9em;
   line-height: 1.5
+}
+.toc nav > ul {
+  padding-left: 0
 }
 .toc ul {
   list-style: none;
@@ -658,9 +661,12 @@ mark {
   hyphens: auto
 }
 @media (min-width:1120px) {
-  .page:has(.content-area > .toc) > .page-header {
+  .page > .page-header {
     margin-left: calc(var(--aside-width) + 2rem);
     max-width: var(--max-width)
+  }
+  .page > .article-body {
+    margin-left: calc(var(--aside-width) + 2rem)
   }
   .toc {
     position: sticky;
@@ -1057,11 +1063,17 @@ pagefind-modal-trigger::part(button):hover {
   font-weight: 400;
   color: var(--color-fg)
 }
+.entry-list-title:empty::before {
+  content: "(Untitled)";
+  color: #999
+}
 .entry-list-category {
   font-size: var(--font-size-small)
 }
 .entry-list-excerpt {
-  color: #888;
+  display: block;
+  flex-basis: 100%;
+  color: #999;
   font-size: var(--font-size-small);
   margin-top: .3em
 }

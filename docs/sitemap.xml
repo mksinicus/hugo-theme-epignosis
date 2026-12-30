@@ -2,18 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://mksinicus.github.io/hugo-theme-epignosis/empty-title-test/</loc>
+  </url><url>
     <loc>https://mksinicus.github.io/hugo-theme-epignosis/</loc>
     <lastmod>2026-12-17T01:05:00+08:00</lastmod>
   </url><url>
-    <loc>https://mksinicus.github.io/hugo-theme-epignosis/markup-test-en/</loc>
+    <loc>https://mksinicus.github.io/hugo-theme-epignosis/category/nous/</loc>
   </url><url>
     <loc>https://mksinicus.github.io/hugo-theme-epignosis/tags/</loc>
     <lastmod>2026-12-17T01:05:00+08:00</lastmod>
   </url><url>
-    <loc>https://mksinicus.github.io/hugo-theme-epignosis/category/techne/</loc>
+    <loc>https://mksinicus.github.io/hugo-theme-epignosis/tags/%E6%B5%8B%E8%AF%95/</loc>
     <lastmod>2026-12-17T01:05:00+08:00</lastmod>
   </url><url>
-    <loc>https://mksinicus.github.io/hugo-theme-epignosis/tags/%E6%B5%8B%E8%AF%95/</loc>
+    <loc>https://mksinicus.github.io/hugo-theme-epignosis/markup-test-en/</loc>
+  </url><url>
+    <loc>https://mksinicus.github.io/hugo-theme-epignosis/category/techne/</loc>
     <lastmod>2026-12-17T01:05:00+08:00</lastmod>
   </url><url>
     <loc>https://mksinicus.github.io/hugo-theme-epignosis/markup-test/</loc>
@@ -44,8 +48,6 @@
     <loc>https://mksinicus.github.io/hugo-theme-epignosis/static-site-tradeoffs/</loc>
   </url><url>
     <loc>https://mksinicus.github.io/hugo-theme-epignosis/tags/%E6%80%A7%E8%83%BD/</loc>
-  </url><url>
-    <loc>https://mksinicus.github.io/hugo-theme-epignosis/category/nous/</loc>
   </url><url>
     <loc>https://mksinicus.github.io/hugo-theme-epignosis/tags/%E6%96%B9%E6%B3%95/</loc>
   </url><url>
