@@ -187,6 +187,16 @@ a.bilink::after {
 a.bilink:hover {
   text-decoration: none
 }
+h1:first-child,
+h2:first-child,
+h3:first-child,
+h4:first-child,
+h5:first-child,
+h6:first-child,
+li ol:first-of-type,
+li ul:first-of-type {
+  margin-top: 0
+}
 h1 + h4,
 h2 + h4,
 h3 + h4,
@@ -226,10 +236,6 @@ blockquote>:last-child,
 li ol:last-child,
 li ul:last-child {
   margin-bottom: 0
-}
-li ol:first-of-type,
-li ul:first-of-type {
-  margin-top: 0
 }
 li > p:first-child {
   margin-top: var(--block-margin)
